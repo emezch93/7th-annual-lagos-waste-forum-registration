@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Register | Lagos Waste Forum 2026 | 7th Edition</title>
-<meta name="description" content="Register for Lagos Waste Forum 2026 (7th Edition): The Circular Megacity. 10th December 2026, 9:00am, Adeyemi Bero Auditorium, Lagos State Secretariat, Alausa, Ikeja.">
+<title>Register | The 7th Lagos Waste Forum 2026</title>
+<meta name="description" content="Register for The 7th Lagos Waste Forum 2026: The Circular Megacity. Thursday, 10th December 2026, 9:00am, Adeyemi Bero Auditorium, Lagos State Secretariat, Alausa, Ikeja.">
 <meta name="theme-color" content="#0A6B38">
-<meta property="og:title" content="Lagos Waste Forum 2026 | 7th Edition">
+<meta property="og:title" content="The 7th Lagos Waste Forum 2026">
 <meta property="og:description" content="The Circular Megacity: Reimagining Lagos Through Waste Diplomacy, Green Investment and Urban Transformation. 10th December 2026.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://emezch93.github.io/7th-annual-lagos-waste-forum-registration/">
@@ -150,6 +150,26 @@ h2{margin:0 0 .6rem;font-family:var(--display);font-weight:800;font-size:clamp(2
   .speaker .bio{grid-area:bio;padding-top:.4rem}
 }
 
+
+/* About */
+.about-grid{display:grid;gap:clamp(2rem,5vw,3.5rem)}
+.about-copy h2{margin-bottom:1.2rem}
+.about-copy p{margin:0 0 1.1rem;max-width:56ch;color:var(--muted)}
+.about-copy .about-lead{font:600 clamp(1.15rem,2.2vw,1.4rem)/1.45 var(--display);color:var(--forest-deep);letter-spacing:-.005em}
+.about-cards{display:grid;gap:1rem}
+.about-card{background:var(--mist);border:1px solid #dfe8cf;border-radius:24px;padding:clamp(1.3rem,3vw,1.8rem)}
+.about-card h3{margin:0 0 .9rem;font:800 1.15rem/1.2 var(--display);color:var(--forest);letter-spacing:-.01em}
+.about-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.about-card li{position:relative;padding-left:1.4rem;line-height:1.5;color:#2c3f34}
+.about-card li::before{content:"";position:absolute;left:0;top:.55em;width:.55rem;height:.55rem;border-radius:50%;background:var(--lime);box-shadow:0 0 0 3px rgba(165,205,57,.28)}
+@media(min-width:900px){.about-grid{grid-template-columns:1.05fr .95fr;align-items:start}}
+
+/* Closing slogan */
+.slogan{background:var(--forest-deep);color:#fff;text-align:center;padding:clamp(3rem,7vw,5rem) 0}
+.slogan-big{margin:0;font:800 clamp(2rem,6vw,4rem)/1.02 var(--display);letter-spacing:-.03em;text-wrap:balance}
+.slogan-sub{margin:1rem 0 0;font:700 clamp(1rem,2.4vw,1.3rem)/1.3 var(--display);color:var(--lime);letter-spacing:.02em}
+.slogan-note{margin:1.2rem auto 0;max-width:46ch;color:var(--lime-pale)}
+
 /* Contact / partnership callout */
 .contact-section{padding-top:0}
 .contact-panel{margin-top:clamp(2rem,5vw,3.2rem);display:grid;gap:1.6rem;background:var(--mist);border-radius:28px;padding:clamp(1.4rem,4vw,2.6rem);border:1px solid #dfe8cf}
@@ -213,7 +233,7 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
   <div class="wrap hero-grid">
     <div class="hero-main">
       <img class="logo" src="assets/logo.png" alt="Lagos Waste Forum" width="860" height="510">
-      <p class="edition"><b>7th</b> Edition | 2026</p>
+      <p class="edition"><b>7th</b> Lagos Waste Forum 2026</p>
       <h1><span class="the">The</span> Circular Megacity</h1>
       <p class="theme">Reimagining Lagos Through Waste Diplomacy, Green Investment &amp; Urban Transformation</p>
       <div class="cta-row">
@@ -226,7 +246,7 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
       <ul class="facts">
         <li>
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4M8 13.5h2M14 13.5h2M8 17h2"/></svg></span>
-          <span>10th December, 2026</span>
+          <span>Thursday, 10th December, 2026</span>
         </li>
         <li>
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></span>
@@ -266,10 +286,39 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
 </section>
 
 <main>
+  <section class="section" aria-labelledby="about-h">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <h2 id="about-h">About the forum</h2>
+        <p class="about-lead">The 7th Lagos Waste Forum brings together government officials, industry leaders, international development partners, investors and circular economy practitioners to discuss the future of waste management in Lagos.</p>
+        <p>Key decision makers and stakeholders will explore practical solutions, investment opportunities and policy pathways for building a sustainable circular economy.</p>
+      </div>
+      <div class="about-cards">
+        <div class="about-card">
+          <h3>On the programme</h3>
+          <ul>
+            <li>Distinguished keynote speakers</li>
+            <li>Strategic panel discussions</li>
+            <li>Institutional engagements</li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3>Why take part</h3>
+          <ul>
+            <li>Engage with policymakers</li>
+            <li>Showcase innovative solutions</li>
+            <li>Explore strategic partnerships</li>
+            <li>Help shape the future of waste governance and circular economy investment in Lagos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" aria-labelledby="sp-h">
     <div class="wrap">
       <h2 id="sp-h">Speakers</h2>
-      <p class="lead">Leaders from government, industry and investment on one stage at Lagos Waste Forum 2026.</p>
+      <p class="lead">Confirmed keynote speakers at the 7th Lagos Waste Forum 2026.</p>
 
       <ul class="speaker-grid">
         <li class="speaker">
@@ -316,7 +365,7 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
   <section class="section register" id="register" aria-labelledby="reg-h">
     <div class="wrap">
       <h2 id="reg-h">Register for the forum</h2>
-      <p class="lead">Complete the form below to register for Lagos Waste Forum 2026, the 7th edition, on 10th December, 2026.</p>
+      <p class="lead">Complete the form below to register for the 7th Lagos Waste Forum 2026 on 10th December, 2026.</p>
       <div class="form-shell" id="formShell"></div>
     </div>
   </section>
@@ -326,7 +375,7 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
       <div class="partners-head">
         <div>
           <h2 id="pt-h">Partners</h2>
-          <p class="lead">The organisations making Lagos Waste Forum 2026 possible.</p>
+          <p class="lead">The organisations making the 7th Lagos Waste Forum 2026 possible.</p>
         </div>
         <button class="marquee-toggle" id="marqueeToggle" type="button" aria-controls="partnerMarquee">Pause scrolling</button>
       </div>
@@ -385,12 +434,19 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
       </div>
     </div>
   </section>
+  <section class="slogan" aria-label="Forum message">
+    <div class="wrap">
+      <p class="slogan-big">This Lagos is our responsibility!</p>
+      <p class="slogan-sub">Our Lagos. Our Responsibility.</p>
+      <p class="slogan-note">Join the collective effort towards building a waste informed community and a circular megacity.</p>
+    </div>
+  </section>
 </main>
 
 <footer>
   <div class="wrap foot">
     <img src="assets/logo.png" alt="Lagos Waste Forum" width="130" height="77">
-    <span>Lagos Waste Forum 2026 | 7th Edition. The Circular Megacity. 10th December, 2026. Adeyemi Bero Auditorium, Alausa, Ikeja.</span>
+    <span>The 7th Lagos Waste Forum 2026. The Circular Megacity. 10th December, 2026. Adeyemi Bero Auditorium, Alausa, Ikeja.</span>
   </div>
 </footer>
 
@@ -403,7 +459,7 @@ const EMBED_FORM = true;
 /* Event details */
 const EVENT_START = new Date("2026-12-10T09:00:00+01:00"); /* 9:00am Lagos time */
 const EVENT_DURATION_HOURS = 4; /* assumed length, used for the calendar file and the "under way" message */
-const EVENT_TITLE = "Lagos Waste Forum 2026: The Circular Megacity";
+const EVENT_TITLE = "The 7th Lagos Waste Forum 2026: The Circular Megacity";
 const EVENT_VENUE = "Adeyemi Bero Auditorium, Lagos State Secretariat, Alausa, Ikeja, Lagos";
 
 /* ---------- Countdown: updates itself, no refresh needed ---------- */
@@ -414,7 +470,7 @@ const EVENT_VENUE = "Adeyemi Bero Auditorium, Lagos State Secretariat, Alausa, I
   const title = document.getElementById("countTitle");
   const dEl = document.getElementById("cd-d"), hEl = document.getElementById("cd-h"), mEl = document.getElementById("cd-m");
   const liveHtml = '<p class="count-done">The forum is under way.</p>';
-  const doneHtml = '<p class="count-done">Lagos Waste Forum 2026 has taken place.</p>';
+  const doneHtml = '<p class="count-done">The 7th Lagos Waste Forum 2026 has taken place.</p>';
   const pad = n => String(n).padStart(2, "0");
   let state = "before", timer = null;
 
