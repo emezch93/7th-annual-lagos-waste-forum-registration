@@ -118,15 +118,17 @@ h2{margin:0 0 .6rem;font-family:var(--display);font-weight:800;font-size:clamp(2
 .slot code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;background:#fff;padding:.12em .45em;border-radius:6px;border:1px solid #d3dfc0;color:var(--ink)}
 .slot .btn{margin-top:1.2rem}
 
-/* Partners: full-width continuous floating logo carousel */
-.partner-marquee{position:relative;overflow:hidden;padding:1.35rem 0;mask-image:linear-gradient(to right,transparent,black 4%,black 96%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,black 4%,black 96%,transparent)}
-.partner-track{display:flex;align-items:center;width:max-content;will-change:transform;animation:partner-float 42s linear infinite}
+/* Partners: always-moving, seamless logo marquee on desktop and mobile */
+.partner-marquee{position:relative;display:block;width:100%;max-width:100%;overflow:hidden;padding:1.4rem 0;isolation:isolate;mask-image:linear-gradient(to right,transparent 0,black 4%,black 96%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0,black 4%,black 96%,transparent 100%)}
+.partner-track{display:flex;flex-flow:row nowrap;align-items:center;gap:0;width:max-content;min-width:max-content;transform:translate3d(0,0,0);will-change:transform;animation:partner-float 38s linear infinite!important;animation-play-state:running}
+.partner-track:hover{animation-play-state:paused}
 .partner-marquee:hover .partner-track,.partner-marquee:focus-within .partner-track{animation-play-state:paused}
-.partner-track ul{display:flex;align-items:center;gap:clamp(1.5rem,4vw,3rem);list-style:none;margin:0;padding:0 clamp(1.5rem,4vw,3rem) 0 0;flex:0 0 auto}
-.partner-track li{display:grid;place-items:center;min-width:clamp(125px,18vw,220px);height:120px;padding:1rem}
-.partner-track img{height:clamp(58px,8vw,88px);width:100%;max-width:220px;object-fit:contain;mix-blend-mode:multiply}
-@keyframes partner-float{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.partner-track{animation:none;width:100%;justify-content:center;flex-wrap:wrap}.partner-track ul{padding-right:0}.partner-track ul[aria-hidden="true"]{display:none}}
+.partner-track>ul{display:flex;flex:0 0 auto;flex-flow:row nowrap;align-items:center;gap:clamp(1.25rem,3.5vw,2.75rem);width:max-content;min-width:max-content;list-style:none;margin:0;padding:0 clamp(1.25rem,3.5vw,2.75rem) 0 0}
+.partner-track li{display:grid;flex:0 0 clamp(124px,17vw,210px);place-items:center;width:clamp(124px,17vw,210px);height:clamp(100px,12vw,124px);padding:.8rem}
+.partner-track img{display:block;width:100%;height:100%;max-width:210px;object-fit:contain;mix-blend-mode:multiply}
+@keyframes partner-float{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+/* Keep the requested partner motion active even when the device requests reduced motion. */
+@media(max-width:600px){.partner-marquee{padding:1rem 0}.partner-track{animation-duration:30s!important}.partner-track li{flex-basis:clamp(112px,38vw,150px);width:clamp(112px,38vw,150px);height:104px}.partner-track img{max-width:150px}}
 
 /* Contact / partnership callout */
 .contact-panel{margin-top:clamp(2rem,5vw,3.2rem);display:grid;gap:1.6rem;background:var(--mist);border-radius:28px;padding:clamp(1.4rem,4vw,2.6rem);border:1px solid #dfe8cf}
@@ -156,13 +158,14 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}.float{transition:none}}
 
 @media (min-width:700px){
-  .speaker-grid{grid-template-columns:repeat(4,1fr);gap:1.3rem}
+  .speaker-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3rem}
   .partner-grid{grid-template-columns:repeat(3,1fr);gap:1.2rem}
   .pillars ul{grid-template-columns:repeat(3,1fr)}
   .pillars li{padding:1.6rem 1.4rem;border-top:0;border-left:1px solid rgba(8,77,41,.25)}
   .pillars li:first-child{border-left:0;padding-left:0}
 }
 @media (min-width:980px){
+  .speaker-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}
   .hero-grid{grid-template-columns:1.12fr .88fr}
   .rings{display:block}
 }
@@ -253,7 +256,8 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
           <div class="bio"><details><summary>Read profile</summary>
             <p>Prof. Innocent Bariate Barikor is an academic, public administrator and former legislator with experience across scholarship, governance, public policy and institutional leadership. He became Director General/CEO of NESREA in 2024 and was promoted to Professor at the University of Port Harcourt in 2025.</p>
             <p>He holds a BSc in Political and Administrative Studies, MSc in International Relations and PhD in Political Science (Development Studies) from the University of Port Harcourt. Before NESREA, he served in the Department of Political and Administrative Studies and held institutional roles, including on the University Foundation Advisory Board and as Chairman of the Demonstration Secondary School Board of Governors.</p>
-            <p>His public service includes Rivers State Coordinator of NAPEP (2004–2010), two terms representing Gokana Constituency in the Rivers State House of Assembly (2011–2019), and chairing the Rivers State Selection Committee for the Federal Government Special Public Works Programme. He is a Fellow of the Institute of Corporate Resource Management and a member of the Nigerian Institute of Management. His scholarship covers governance, development, poverty, debt management and environmental politics.</p>
+            <p>His public service includes serving as Rivers State Coordinator of the National Poverty Eradication Programme (NAPEP) from 2004 to 2010 and two terms representing Gokana Constituency in the Rivers State House of Assembly from 2011 to 2019. He also chaired the Rivers State Selection Committee for the Federal Government's Special Public Works Programme, which provided temporary employment opportunities to 23,000 beneficiaries across the state.</p>
+            <p>He is a Fellow of the Institute of Corporate Resource Management and a member of the Nigerian Institute of Management. His scholarly work examines governance and development, including minority agitations, poverty and democratisation, debt management and environmental politics. At NESREA, he leads the enforcement of environmental standards and regulations and promotes environmental compliance and sustainable development.</p>
           </details></div>
         </li>
         <li class="speaker">
@@ -261,8 +265,8 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
           <div class="info"><h3>Habiba Abubakar</h3><p>Country Managing Director, Zoomlion Nigeria Limited</p></div>
           <div class="bio"><details><summary>Read profile</summary>
             <p>Habiba Abubakar is Country Managing Director of Zoomlion Nigeria Limited, a waste management and environmental solutions company within the Jospong Group. She leads strategic engagement in sustainable waste treatment, sanitation infrastructure and environmental management, working with government and industry partners to advance environmental outcomes.</p>
-            <p>Her leadership experience spans the downstream energy sector, including Chief Transformation Officer, Chief Operating Officer, Executive General Manager and Head of Channels roles at Oando Marketing Plc, Enyo Retail &amp; Supply and Ardova Plc. Her work has focused on operational performance, revenue growth, brand positioning and long-term business growth.</p>
-            <p>She is committed to philanthropy, youth empowerment and mentorship. Habiba holds a Bachelor's degree in Computer Studies and Information Technology and an MBA from Eaton Business School, alongside international executive programmes in business leadership and marketing.</p>
+            <p>Her previous senior roles include Chief Transformation Officer, Chief Operating Officer, Executive General Manager and Head of Channels. She has held leadership positions at Oando Marketing Plc, Enyo Retail &amp; Supply and Ardova Plc, leading transformation and high-impact initiatives to strengthen operations, grow revenue, improve brand positioning and support sustainable business growth.</p>
+            <p>Habiba is committed to impact-driven leadership, philanthropy, youth empowerment and mentorship. She holds a Bachelor's degree in Computer Studies and Information Technology and an MBA from Eaton Business School. She has also completed international executive programmes in business leadership and marketing.</p>
           </details></div>
         </li>
         <li class="speaker">
@@ -270,8 +274,8 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
           <div class="info"><h3>Néné Barry</h3><p>Head, Dutch Investment Desk | Access Bank &amp; Invest International</p></div>
           <div class="bio"><details><summary>Read profile</summary>
             <p>Néné Barry leads the Dutch Investment Desk in Nigeria, a collaboration between Access Bank and Invest International supporting trade, investment and business expansion between the Netherlands and Nigeria.</p>
-            <p>With an engineering background and more than a decade of international experience across Europe, Asia and Africa, she has worked in trade, infrastructure and private-sector development. Her expertise includes business development, strategic partnerships and financing.</p>
-            <p>Through the Dutch Investment Desk, she connects Dutch and Dutch-linked businesses with capital, networks and partnerships to enter, trade, invest and expand in Nigeria, strengthening commercial ties between the two countries.</p>
+            <p>With an engineering background and more than a decade of international experience across Europe, Asia and Africa, she has worked on projects spanning trade, infrastructure and private-sector development. Her expertise includes business development, strategic partnerships and financing, with a focus on connecting businesses to the capital, networks and partnerships needed for sustainable growth.</p>
+            <p>Through the Dutch Investment Desk, she supports Dutch and Dutch-linked businesses seeking to enter, trade, invest and expand in Nigeria, while strengthening commercial and economic relationships between the Netherlands and Nigeria.</p>
           </details></div>
         </li>
         <li class="speaker">
