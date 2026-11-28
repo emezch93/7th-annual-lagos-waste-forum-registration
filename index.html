@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | Lagos Waste Forum, 7th Annual Edition</title>
+<meta name="description" content="Register for the 7th Annual Lagos Waste Forum: The Circular Megacity. 10th December 2026, 9:00am, Adeyemi Bero Auditorium, Lagos State Secretariat, Alausa, Ikeja.">
+<meta name="theme-color" content="#0A6B38">
+<meta property="og:title" content="Lagos Waste Forum, 7th Annual Edition">
+<meta property="og:description" content="The Circular Megacity: Reimagining Lagos Through Waste Diplomacy, Green Investment and Urban Transformation. 10th December 2026.">
+<meta property="og:image" content="assets/logo.png">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --forest:#0A6B38;
+  --forest-deep:#084D29;
+  --red:#E3242B;
+  --lime:#A5CD39;
+  --lime-pale:#DCE9A0;
+  --ink:#10241A;
+  --muted:#4A5C51;
+  --paper:#FFFFFF;
+  --mist:#F4F8EA;
+  --display:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:1160px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--wrap),100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:50}
+.skip:focus{left:0}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font:600 1rem/1 var(--body);padding:1.05rem 1.6rem;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease,color .15s ease,border-color .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#C71B22}
+.btn-ghost{background:transparent;color:var(--forest);border-color:var(--forest)}
+.btn-ghost:hover{background:var(--forest);color:#fff}
+.btn-light{background:#fff;color:var(--forest-deep)}
+.btn-light:hover{background:var(--lime-pale)}
+
+/* Hero */
+.hero{position:relative;padding:clamp(2rem,5vw,3.5rem) 0 clamp(3.5rem,8vw,6rem);overflow:hidden}
+.swoosh{position:absolute;top:0;right:0;width:clamp(160px,26vw,340px);height:auto;pointer-events:none}
+.hero-grid{position:relative;display:grid;gap:clamp(2.5rem,5vw,4rem);grid-template-columns:1fr;align-items:center}
+.logo{width:clamp(250px,34vw,400px);mix-blend-mode:multiply;margin-bottom:clamp(1.8rem,4vw,2.8rem)}
+.edition{display:inline-flex;align-items:center;gap:.7rem;margin:0 0 1.1rem;font:600 1rem/1 var(--body);color:var(--forest-deep)}
+.edition b{display:grid;place-items:center;width:3.1rem;height:3.1rem;border-radius:50%;background:var(--red);color:#fff;font:800 1.15rem/1 var(--display)}
+h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,9.5vw,7.4rem);line-height:.9;letter-spacing:-.035em;color:var(--forest);text-wrap:balance}
+h1 .the{display:block;font-size:.5em;letter-spacing:-.02em;color:var(--forest-deep);margin-bottom:.12em}
+.theme{margin:1.6rem 0 2rem;max-width:34ch;font:600 clamp(1.15rem,2.2vw,1.45rem)/1.35 var(--display);color:var(--forest-deep)}
+.cta-row{display:flex;flex-wrap:wrap;gap:.9rem}
+
+/* Details panel */
+.panel{position:relative;isolation:isolate;padding:clamp(1.8rem,4vw,2.6rem);color:var(--ink)}
+.panel::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--lime-pale);border-radius:44px;transform:rotate(-1.6deg)}
+.panel::after{content:"";position:absolute;z-index:-2;right:-14px;bottom:-14px;width:46%;height:46%;background:var(--red);border-radius:36px;transform:rotate(3deg)}
+.facts{list-style:none;margin:0 0 1.8rem;padding:0;display:grid;gap:1.05rem}
+.facts li{display:grid;grid-template-columns:2rem 1fr;gap:.85rem;align-items:start;font:600 clamp(1.1rem,2vw,1.3rem)/1.3 var(--display)}
+.facts svg{width:1.7rem;height:1.7rem;margin-top:.05rem;color:var(--forest-deep)}
+.facts small{display:block;font:500 .95rem/1.4 var(--body);color:var(--muted);margin-top:.15rem}
+.facts a{text-decoration-thickness:2px;text-underline-offset:3px}
+.count-title{margin:0 0 .7rem;font:600 1rem/1.2 var(--body);color:var(--forest-deep)}
+.count{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin:0}
+.count div{background:var(--forest);color:#fff;border-radius:20px;padding:1rem .4rem .8rem;text-align:center}
+.count dd{order:1}.count dt{order:2;font:500 .9rem/1 var(--body);color:var(--lime-pale);margin-top:.35rem}
+.count dd{margin:0;font:800 clamp(2.3rem,7vw,3.5rem)/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.count div{display:flex;flex-direction:column;align-items:center}
+.count-note{margin:.9rem 0 0;font-size:.9rem;line-height:1.4;color:var(--muted)}
+.count-done{margin:0;padding:1.2rem 1.4rem;border-radius:20px;background:var(--forest);color:#fff;font:700 1.3rem/1.3 var(--display)}
+
+/* Sections */
+.section{padding:clamp(3.5rem,8vw,6rem) 0}
+h2{margin:0 0 .6rem;font-family:var(--display);font-weight:800;font-size:clamp(2rem,5vw,3.4rem);line-height:1;letter-spacing:-.03em;color:var(--forest)}
+.lead{margin:0 0 clamp(2rem,5vw,3.2rem);max-width:52ch;color:var(--muted)}
+
+/* Speakers */
+.speakers{background:var(--mist)}
+.speaker-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:2.2rem 1.2rem}
+.speaker{position:relative}
+.frame{position:relative;isolation:isolate;margin:0 0 1.1rem .5rem}
+.frame::before{content:"";position:absolute;z-index:-1;left:-.6rem;bottom:-.6rem;width:58%;height:62%;background:var(--red);border-radius:34% 40% 38% 44%}
+.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border:clamp(5px,1vw,8px) solid var(--forest);border-radius:clamp(22px,4vw,34px);background:#fff}
+.speaker h3{margin:0;font:800 clamp(1.05rem,2.2vw,1.3rem)/1.15 var(--display);letter-spacing:-.01em}
+.speaker p{margin:.3rem 0 0;font-size:.95rem;line-height:1.4;color:var(--muted)}
+
+/* Register */
+.register{background:var(--forest);color:#fff;position:relative;overflow:hidden}
+.register h2{color:#fff}
+.register .lead{color:var(--lime-pale)}
+.register::after{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;border:48px solid var(--lime);opacity:.18;pointer-events:none}
+.form-shell{position:relative;background:#fff;color:var(--ink);border-radius:28px;padding:clamp(.6rem,2vw,1.2rem);box-shadow:0 24px 60px rgba(4,40,20,.35)}
+.form-shell iframe{display:block;width:100%;height:min(1100px,150vh);border:0;border-radius:20px;background:#fff}
+.form-open{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;padding:1rem .6rem .4rem;font-size:.95rem;color:var(--muted)}
+.form-open a{font-weight:600;color:var(--forest)}
+.slot{padding:clamp(2rem,6vw,3.5rem);text-align:center;border:2.5px dashed var(--forest);border-radius:22px;background:var(--mist)}
+.slot h3{margin:0 0 .6rem;font:800 1.5rem/1.15 var(--display);color:var(--forest)}
+.slot p{margin:.4rem auto;max-width:48ch;color:var(--muted)}
+.slot code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;background:#fff;padding:.12em .45em;border-radius:6px;border:1px solid #d3dfc0;color:var(--ink)}
+.slot .btn{margin-top:1.2rem}
+
+/* Partners */
+.partner-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1.4rem,4vw,2.6rem) 1.5rem;align-items:center;justify-items:center}
+.partner-grid img{height:clamp(58px,9vw,84px);width:auto;max-width:100%;object-fit:contain;mix-blend-mode:multiply}
+
+/* Footer */
+footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
+.foot img{width:130px;mix-blend-mode:multiply}
+
+/* Load moment: the hero settles in once */
+@media (prefers-reduced-motion:no-preference){
+  .panel{animation:settle .8s cubic-bezier(.2,.8,.2,1) both .15s}
+  @keyframes settle{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+
+@media (min-width:700px){
+  .speaker-grid{grid-template-columns:repeat(4,1fr);gap:2rem 1.6rem}
+  .speaker:nth-child(even){margin-top:2.6rem}
+  .partner-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:980px){
+  .hero-grid{grid-template-columns:1.12fr .88fr}
+}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#register">Skip to registration</a>
+
+<header class="hero">
+  <svg class="swoosh" viewBox="0 0 340 260" aria-hidden="true" focusable="false">
+    <path d="M60 0H340V250C250 215 140 120 60 0Z" fill="#0A6B38"/>
+    <path d="M0 0H62C150 140 250 235 340 270V232C250 200 140 110 60 0" fill="#E3242B"/>
+  </svg>
+
+  <div class="wrap hero-grid">
+    <div class="hero-main">
+      <img class="logo" src="assets/logo.png" alt="Lagos Waste Forum" width="860" height="510">
+      <p class="edition"><b>7th</b> Annual Edition</p>
+      <h1><span class="the">The</span>Circular Megacity</h1>
+      <p class="theme">Reimagining Lagos Through Waste Diplomacy, Green Investment &amp; Urban Transformation</p>
+      <div class="cta-row">
+        <a class="btn btn-red" data-register href="#register">Register now</a>
+        <button class="btn btn-ghost" type="button" id="addCal">Add to calendar</button>
+      </div>
+    </div>
+
+    <aside class="panel" aria-label="Event details">
+      <ul class="facts">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4M8 13.5h2M14 13.5h2M8 17h2"/></svg>
+          <span>10th December, 2026</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+          <span>9:00am</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s7-6.2 7-11.5a7 7 0 1 0-14 0c0 5.3 7 11.5 7 11.5Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <span>
+            <a id="mapLink" href="#" target="_blank" rel="noopener">Adeyemi Bero Auditorium, Lagos State Secretariat, Alausa, Ikeja.</a>
+          </span>
+        </li>
+      </ul>
+
+      <p class="count-title" id="countTitle">Starts in</p>
+      <div id="countWrap">
+        <dl class="count" aria-labelledby="countTitle">
+          <div><dt>Days</dt><dd id="cd-d">--</dd></div>
+          <div><dt>Hours</dt><dd id="cd-h">--</dd></div>
+          <div><dt>Minutes</dt><dd id="cd-m">--</dd></div>
+        </dl>
+        <p class="count-note">Counted from the moment you opened this page.</p>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<main>
+  <section class="section speakers" aria-labelledby="sp-h">
+    <div class="wrap">
+      <h2 id="sp-h">Speakers</h2>
+      <p class="lead">Leaders from government, industry and investment on one stage for the 7th edition.</p>
+
+      <ul class="speaker-grid">
+        <li class="speaker">
+          <figure class="frame"><img src="assets/speakers/barikor.jpg" alt="Prof. Innocent Bariate Barikor" loading="lazy"></figure>
+          <h3>Prof. Innocent Bariate Barikor</h3>
+          <p>Director General, NESREA</p>
+        </li>
+        <li class="speaker">
+          <figure class="frame"><img src="assets/speakers/habiba.jpg" alt="Habiba Abubakar" loading="lazy"></figure>
+          <h3>Habiba Abubakar</h3>
+          <p>Managing Director, Zoomlion Nig. Ltd.</p>
+        </li>
+        <li class="speaker">
+          <figure class="frame"><img src="assets/speakers/nene.jpg" alt="Nene Barry" loading="lazy"></figure>
+          <h3>Nene Barry</h3>
+          <p>Head of Dutch Investment Desk / Invest International &amp; Access Bank</p>
+        </li>
+        <li class="speaker">
+          <figure class="frame"><img src="assets/speakers/esien.jpg" alt="Chief Dr. Akpabio Ndarake Esien" loading="lazy"></figure>
+          <h3>Chief Dr. Akpabio Ndarake Esien</h3>
+          <p>PhD, AmbGw, JP<br>President, WAMASON</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section register" id="register" aria-labelledby="reg-h">
+    <div class="wrap">
+      <h2 id="reg-h">Register for the forum</h2>
+      <p class="lead">Complete the form below to register for the 7th Annual Lagos Waste Forum on 10th December, 2026.</p>
+      <div class="form-shell" id="formShell"></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="pt-h">
+    <div class="wrap">
+      <h2 id="pt-h">Partners</h2>
+      <p class="lead">The organisations making the 7th edition possible.</p>
+      <ul class="partner-grid">
+        <li><img src="assets/partners/netzero.png" alt="NetZero Nigeria Solution" loading="lazy"></li>
+        <li><img src="assets/partners/eu.png" alt="Funded by the European Union" loading="lazy"></li>
+        <li><img src="assets/partners/unido.png" alt="UNIDO" loading="lazy"></li>
+        <li><img src="assets/partners/cityscope.png" alt="CityScope Africa" loading="lazy"></li>
+        <li><img src="assets/partners/cocacola.png" alt="The Coca-Cola Company" loading="lazy"></li>
+        <li><img src="assets/partners/sweep.png" alt="SWEEP" loading="lazy"></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="assets/logo.png" alt="Lagos Waste Forum" width="130" height="77">
+    <span>The Circular Megacity. 10th December, 2026. Adeyemi Bero Auditorium, Alausa, Ikeja.</span>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   SETUP
+   Paste your Google Form link between the quotes below.
+   Example: "https://docs.google.com/forms/d/e/XXXXXXXX/viewform"
+   EMBED_FORM true  = the form appears inside the page.
+   EMBED_FORM false = buttons open the form in a new tab.
+   (Short forms.gle links cannot be embedded. They open in a new tab.)
+   ============================================================ */
+const GOOGLE_FORM_URL = "";
+const EMBED_FORM = true;
+
+/* Event details */
+const EVENT_START = new Date("2026-12-10T09:00:00+01:00"); /* 9:00am Lagos time */
+const EVENT_TITLE = "Lagos Waste Forum 7th Annual Edition: The Circular Megacity";
+const EVENT_VENUE = "Adeyemi Bero Auditorium, Lagos State Secretariat, Alausa, Ikeja, Lagos";
+
+/* ---------- Countdown: calculated once, when the page opens ---------- */
+(function(){
+  const diff = EVENT_START - new Date();
+  const wrap = document.getElementById("countWrap");
+  const title = document.getElementById("countTitle");
+  if (diff <= 0){
+    const live = Date.now() - EVENT_START < 864e5;
+    title.textContent = "";
+    wrap.innerHTML = '<p class="count-done">' + (live ? "The forum is happening today." : "The 7th edition has taken place.") + "</p>";
+    return;
+  }
+  const pad = n => String(n).padStart(2, "0");
+  document.getElementById("cd-d").textContent = Math.floor(diff / 864e5);
+  document.getElementById("cd-h").textContent = pad(Math.floor(diff % 864e5 / 36e5));
+  document.getElementById("cd-m").textContent = pad(Math.floor(diff % 36e5 / 6e4));
+})();
+
+/* ---------- Venue map link ---------- */
+document.getElementById("mapLink").href =
+  "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(EVENT_VENUE);
+
+/* ---------- Google Form ---------- */
+(function(){
+  const shell = document.getElementById("formShell");
+  const url = GOOGLE_FORM_URL.trim();
+  let canEmbed = EMBED_FORM;
+
+  if (!url){
+    shell.innerHTML =
+      '<div class="slot"><h3>Registration form goes here</h3>' +
+      '<p>Open <code>index.html</code>, find <code>GOOGLE_FORM_URL</code> near the bottom, and paste your Google Form link.</p></div>';
+    return;
+  }
+
+  let host = "";
+  try { host = new URL(url).hostname; } catch(e){}
+  if (host === "forms.gle") canEmbed = false;
+
+  /* Point every Register button at the right place */
+  document.querySelectorAll("[data-register]").forEach(a => {
+    if (!canEmbed){ a.href = url; a.target = "_blank"; a.rel = "noopener"; }
+  });
+
+  if (canEmbed){
+    const src = url.includes("embedded=true") ? url : url + (url.includes("?") ? "&" : "?") + "embedded=true";
+    shell.innerHTML =
+      '<iframe src="' + src + '" title="Lagos Waste Forum registration form" loading="lazy">Loading form</iframe>' +
+      '<div class="form-open"><span>Form not loading?</span><a href="' + url + '" target="_blank" rel="noopener">Open it in a new tab</a></div>';
+  } else {
+    shell.innerHTML =
+      '<div class="slot"><h3>Ready to register?</h3><p>The registration form opens in a new tab.</p>' +
+      '<a class="btn btn-red" href="' + url + '" target="_blank" rel="noopener">Open registration form</a></div>';
+  }
+})();
+
+/* ---------- Add to calendar (.ics) ---------- */
+document.getElementById("addCal").addEventListener("click", function(){
+  const fmt = d => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+  const end = new Date(EVENT_START.getTime() + 4 * 36e5);
+  const ics = [
+    "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Lagos Waste Forum//EN","BEGIN:VEVENT",
+    "UID:lwf7-2026@lagoswasteforum",
+    "DTSTAMP:" + fmt(new Date()),
+    "DTSTART:" + fmt(EVENT_START),
+    "DTEND:" + fmt(end),
+    "SUMMARY:" + EVENT_TITLE,
+    "LOCATION:" + EVENT_VENUE.replace(/,/g, "\\,"),
+    "END:VEVENT","END:VCALENDAR"
+  ].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics], {type:"text/calendar"}));
+  a.download = "lagos-waste-forum-2026.ics";
+  document.body.appendChild(a); a.click(); a.remove();
+});
+</script>
+</body>
+</html>
