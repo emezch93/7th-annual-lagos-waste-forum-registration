@@ -50,10 +50,11 @@ a{color:inherit}
 .btn-light:hover{background:var(--lime-pale)}
 
 /* Hero */
-.hero{position:relative;padding:clamp(2rem,5vw,3.5rem) 0 clamp(3.5rem,8vw,6rem);overflow:hidden}
-.swoosh{position:absolute;top:0;right:0;width:clamp(160px,26vw,340px);height:auto;pointer-events:none}
-.hero-grid{position:relative;display:grid;gap:clamp(2.5rem,5vw,4rem);grid-template-columns:1fr;align-items:center}
-.logo{width:clamp(250px,34vw,400px);mix-blend-mode:multiply;margin-bottom:clamp(1.8rem,4vw,2.8rem)}
+.hero{position:relative;padding:clamp(2rem,5vw,3.5rem) 0 clamp(3.5rem,8vw,6rem);overflow:hidden;background:linear-gradient(180deg,#fff 0%,#fff 55%,var(--mist) 100%)}
+.swoosh{position:absolute;top:0;right:0;width:clamp(150px,24vw,320px);height:auto;pointer-events:none;z-index:1}
+.rings{position:absolute;right:-220px;top:50%;width:820px;height:820px;transform:translateY(-46%);pointer-events:none;display:none}
+.hero-grid{position:relative;z-index:2;display:grid;gap:clamp(2.5rem,5vw,4rem);grid-template-columns:1fr;align-items:center}
+.logo{width:clamp(250px,34vw,400px);mix-blend-mode:multiply;margin-bottom:clamp(1.8rem,4vw,2.6rem)}
 .edition{display:inline-flex;align-items:center;gap:.7rem;margin:0 0 1.1rem;font:600 1rem/1 var(--body);color:var(--forest-deep)}
 .edition b{display:grid;place-items:center;width:3.1rem;height:3.1rem;border-radius:50%;background:var(--red);color:#fff;font:800 1.15rem/1 var(--display)}
 h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(3.2rem,9.5vw,7.4rem);line-height:.9;letter-spacing:-.035em;color:var(--forest);text-wrap:balance}
@@ -62,22 +63,27 @@ h1 .the{display:block;font-size:.5em;letter-spacing:-.02em;color:var(--forest-de
 .cta-row{display:flex;flex-wrap:wrap;gap:.9rem}
 
 /* Details panel */
-.panel{position:relative;isolation:isolate;padding:clamp(1.8rem,4vw,2.6rem);color:var(--ink)}
-.panel::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--lime-pale);border-radius:44px;transform:rotate(-1.6deg)}
-.panel::after{content:"";position:absolute;z-index:-2;right:-14px;bottom:-14px;width:46%;height:46%;background:var(--red);border-radius:36px;transform:rotate(3deg)}
-.facts{list-style:none;margin:0 0 1.8rem;padding:0;display:grid;gap:1.05rem}
-.facts li{display:grid;grid-template-columns:2rem 1fr;gap:.85rem;align-items:start;font:600 clamp(1.1rem,2vw,1.3rem)/1.3 var(--display)}
-.facts svg{width:1.7rem;height:1.7rem;margin-top:.05rem;color:var(--forest-deep)}
-.facts small{display:block;font:500 .95rem/1.4 var(--body);color:var(--muted);margin-top:.15rem}
-.facts a{text-decoration-thickness:2px;text-underline-offset:3px}
-.count-title{margin:0 0 .7rem;font:600 1rem/1.2 var(--body);color:var(--forest-deep)}
+.panel{background:var(--forest);color:#fff;border-radius:32px;padding:clamp(1.7rem,3.5vw,2.5rem);box-shadow:0 30px 70px -24px rgba(8,77,41,.55)}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.facts li{display:grid;grid-template-columns:2.4rem 1fr;gap:.9rem;align-items:center;font:600 clamp(1.1rem,2vw,1.3rem)/1.3 var(--display)}
+.facts .ic{display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:rgba(255,255,255,.12);color:var(--lime)}
+.facts svg{width:1.3rem;height:1.3rem}
+.facts a{text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--lime)}
+.facts a:hover{color:var(--lime-pale)}
+.countdown{margin-top:1.6rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.2)}
+.count-title{margin:0 0 .8rem;font:600 1rem/1.2 var(--body);color:var(--lime-pale)}
 .count{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin:0}
-.count div{background:var(--forest);color:#fff;border-radius:20px;padding:1rem .4rem .8rem;text-align:center}
-.count dd{order:1}.count dt{order:2;font:500 .9rem/1 var(--body);color:var(--lime-pale);margin-top:.35rem}
-.count dd{margin:0;font:800 clamp(2.3rem,7vw,3.5rem)/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.count div{display:flex;flex-direction:column;align-items:center}
-.count-note{margin:.9rem 0 0;font-size:.9rem;line-height:1.4;color:var(--muted)}
-.count-done{margin:0;padding:1.2rem 1.4rem;border-radius:20px;background:var(--forest);color:#fff;font:700 1.3rem/1.3 var(--display)}
+.count div{display:flex;flex-direction:column;align-items:center;background:#fff;color:var(--forest-deep);border-radius:20px;padding:1rem .4rem .85rem;text-align:center}
+.count dd{order:1;margin:0;font:800 clamp(2.3rem,7vw,3.5rem)/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.count dt{order:2;font:600 .9rem/1 var(--body);color:var(--muted);margin-top:.4rem}
+.count-note{margin:.9rem 0 0;font-size:.9rem;line-height:1.4;color:var(--lime-pale);opacity:.85}
+.count-done{margin:0;padding:1.2rem 1.4rem;border-radius:20px;background:#fff;color:var(--forest-deep);font:800 1.3rem/1.3 var(--display)}
+
+/* Theme pillars */
+.pillars{background:var(--lime);color:var(--forest-deep)}
+.pillars ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr}
+.pillars li{padding:1.1rem 0;font:800 clamp(1.3rem,3vw,2rem)/1.1 var(--display);letter-spacing:-.02em;border-top:1px solid rgba(8,77,41,.25)}
+.pillars li:first-child{border-top:0}
 
 /* Sections */
 .section{padding:clamp(3.5rem,8vw,6rem) 0}
@@ -85,20 +91,17 @@ h2{margin:0 0 .6rem;font-family:var(--display);font-weight:800;font-size:clamp(2
 .lead{margin:0 0 clamp(2rem,5vw,3.2rem);max-width:52ch;color:var(--muted)}
 
 /* Speakers */
-.speakers{background:var(--mist)}
-.speaker-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:2.2rem 1.2rem}
-.speaker{position:relative}
-.frame{position:relative;isolation:isolate;margin:0 0 1.1rem .5rem}
-.frame::before{content:"";position:absolute;z-index:-1;left:-.6rem;bottom:-.6rem;width:58%;height:62%;background:var(--red);border-radius:34% 40% 38% 44%}
-.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border:clamp(5px,1vw,8px) solid var(--forest);border-radius:clamp(22px,4vw,34px);background:#fff}
-.speaker h3{margin:0;font:800 clamp(1.05rem,2.2vw,1.3rem)/1.15 var(--display);letter-spacing:-.01em}
-.speaker p{margin:.3rem 0 0;font-size:.95rem;line-height:1.4;color:var(--muted)}
+.speaker-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.speaker{position:relative;aspect-ratio:3/4;border-radius:26px;overflow:hidden;background:var(--forest);isolation:isolate}
+.speaker img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0%}
+.speaker .info{position:absolute;left:0;right:0;bottom:0;padding:3.4rem 1rem 1rem;background:linear-gradient(to top,rgba(5,45,24,.96) 0%,rgba(5,45,24,.78) 55%,rgba(5,45,24,0) 100%)}
+.speaker h3{margin:0;font:800 clamp(1rem,2.2vw,1.25rem)/1.15 var(--display);color:#fff;letter-spacing:-.01em}
+.speaker p{margin:.35rem 0 0;font-size:.88rem;line-height:1.35;color:var(--lime-pale)}
 
 /* Register */
-.register{background:var(--forest);color:#fff;position:relative;overflow:hidden}
+.register{background:radial-gradient(circle at 92% 0%,#12894A 0,rgba(18,137,74,0) 45%),var(--forest);color:#fff}
 .register h2{color:#fff}
 .register .lead{color:var(--lime-pale)}
-.register::after{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;border:48px solid var(--lime);opacity:.18;pointer-events:none}
 .form-shell{position:relative;background:#fff;color:var(--ink);border-radius:28px;padding:clamp(.6rem,2vw,1.2rem);box-shadow:0 24px 60px rgba(4,40,20,.35)}
 .form-shell iframe{display:block;width:100%;height:min(1100px,150vh);border:0;border-radius:20px;background:#fff}
 .form-open{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;padding:1rem .6rem .4rem;font-size:.95rem;color:var(--muted)}
@@ -110,28 +113,36 @@ h2{margin:0 0 .6rem;font-family:var(--display);font-weight:800;font-size:clamp(2
 .slot .btn{margin-top:1.2rem}
 
 /* Partners */
-.partner-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1.4rem,4vw,2.6rem) 1.5rem;align-items:center;justify-items:center}
-.partner-grid img{height:clamp(58px,9vw,84px);width:auto;max-width:100%;object-fit:contain;mix-blend-mode:multiply}
+.partner-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.partner-grid li{display:grid;place-items:center;padding:1.4rem 1rem;min-height:130px;border:1px solid #dfe8cf;border-radius:22px;background:#fff}
+.partner-grid img{height:clamp(54px,9vw,78px);width:auto;max-width:100%;object-fit:contain;mix-blend-mode:multiply}
 
 /* Footer */
 footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;color:var(--muted)}
 .foot{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
 .foot img{width:130px;mix-blend-mode:multiply}
 
-/* Load moment: the hero settles in once */
+/* Floating register button */
+.float{position:fixed;right:1rem;bottom:1rem;z-index:30;opacity:0;pointer-events:none;transform:translateY(14px);transition:opacity .25s ease,transform .25s ease;box-shadow:0 12px 30px rgba(227,36,43,.4)}
+.float.show{opacity:1;pointer-events:auto;transform:none}
+
+/* Load moment: the hero panel settles in once */
 @media (prefers-reduced-motion:no-preference){
   .panel{animation:settle .8s cubic-bezier(.2,.8,.2,1) both .15s}
   @keyframes settle{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}.float{transition:none}}
 
 @media (min-width:700px){
-  .speaker-grid{grid-template-columns:repeat(4,1fr);gap:2rem 1.6rem}
-  .speaker:nth-child(even){margin-top:2.6rem}
-  .partner-grid{grid-template-columns:repeat(3,1fr)}
+  .speaker-grid{grid-template-columns:repeat(4,1fr);gap:1.3rem}
+  .partner-grid{grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .pillars ul{grid-template-columns:repeat(3,1fr)}
+  .pillars li{padding:1.6rem 1.4rem;border-top:0;border-left:1px solid rgba(8,77,41,.25)}
+  .pillars li:first-child{border-left:0;padding-left:0}
 }
 @media (min-width:980px){
   .hero-grid{grid-template-columns:1.12fr .88fr}
+  .rings{display:block}
 }
 </style>
 </head>
@@ -143,6 +154,13 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
   <svg class="swoosh" viewBox="0 0 340 260" aria-hidden="true" focusable="false">
     <path d="M60 0H340V250C250 215 140 120 60 0Z" fill="#0A6B38"/>
     <path d="M0 0H62C150 140 250 235 340 270V232C250 200 140 110 60 0" fill="#E3242B"/>
+  </svg>
+
+  <svg class="rings" viewBox="0 0 400 400" fill="none" aria-hidden="true" focusable="false">
+    <circle cx="200" cy="200" r="196" stroke="#A5CD39" stroke-opacity=".45" stroke-width="1.5"/>
+    <circle cx="200" cy="200" r="150" stroke="#A5CD39" stroke-opacity=".4" stroke-width="1.5"/>
+    <circle cx="200" cy="200" r="104" stroke="#A5CD39" stroke-opacity=".35" stroke-width="1.5"/>
+    <circle cx="200" cy="200" r="58" stroke="#A5CD39" stroke-opacity=".3" stroke-width="1.5"/>
   </svg>
 
   <div class="wrap hero-grid">
@@ -160,21 +178,22 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
     <aside class="panel" aria-label="Event details">
       <ul class="facts">
         <li>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4M8 13.5h2M14 13.5h2M8 17h2"/></svg>
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4M8 13.5h2M14 13.5h2M8 17h2"/></svg></span>
           <span>10th December, 2026</span>
         </li>
         <li>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></span>
           <span>9:00am</span>
         </li>
         <li>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s7-6.2 7-11.5a7 7 0 1 0-14 0c0 5.3 7 11.5 7 11.5Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s7-6.2 7-11.5a7 7 0 1 0-14 0c0 5.3 7 11.5 7 11.5Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
           <span>
             <a id="mapLink" href="#" target="_blank" rel="noopener">Adeyemi Bero Auditorium, Lagos State Secretariat, Alausa, Ikeja.</a>
           </span>
         </li>
       </ul>
 
+      <div class="countdown">
       <p class="count-title" id="countTitle">Starts in</p>
       <div id="countWrap">
         <dl class="count" aria-labelledby="countTitle">
@@ -184,36 +203,43 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
         </dl>
         <p class="count-note">Counted from the moment you opened this page.</p>
       </div>
+      </div>
     </aside>
   </div>
 </header>
 
+<section class="pillars" aria-label="Forum themes">
+  <div class="wrap">
+    <ul>
+      <li>Waste Diplomacy</li>
+      <li>Green Investment</li>
+      <li>Urban Transformation</li>
+    </ul>
+  </div>
+</section>
+
 <main>
-  <section class="section speakers" aria-labelledby="sp-h">
+  <section class="section" aria-labelledby="sp-h">
     <div class="wrap">
       <h2 id="sp-h">Speakers</h2>
       <p class="lead">Leaders from government, industry and investment on one stage for the 7th edition.</p>
 
       <ul class="speaker-grid">
         <li class="speaker">
-          <figure class="frame"><img src="speakers/barikor.jpg" alt="Prof. Innocent Bariate Barikor" loading="lazy"></figure>
-          <h3>Prof. Innocent Bariate Barikor</h3>
-          <p>Director General, NESREA</p>
+          <img src="speakers/barikor.jpg" alt="Prof. Innocent Bariate Barikor" loading="lazy">
+          <div class="info"><h3>Prof. Innocent Bariate Barikor</h3><p>Director General, NESREA</p></div>
         </li>
         <li class="speaker">
-          <figure class="frame"><img src="speakers/habiba.jpg" alt="Habiba Abubakar" loading="lazy"></figure>
-          <h3>Habiba Abubakar</h3>
-          <p>Managing Director, Zoomlion Nig. Ltd.</p>
+          <img src="speakers/habiba.jpg" alt="Habiba Abubakar" loading="lazy">
+          <div class="info"><h3>Habiba Abubakar</h3><p>Managing Director, Zoomlion Nig. Ltd.</p></div>
         </li>
         <li class="speaker">
-          <figure class="frame"><img src="speakers/nene.jpg" alt="Nene Barry" loading="lazy"></figure>
-          <h3>Nene Barry</h3>
-          <p>Head of Dutch Investment Desk / Invest International &amp; Access Bank</p>
+          <img src="speakers/nene.jpg" alt="Nene Barry" loading="lazy">
+          <div class="info"><h3>Nene Barry</h3><p>Head of Dutch Investment Desk / Invest International &amp; Access Bank</p></div>
         </li>
         <li class="speaker">
-          <figure class="frame"><img src="speakers/esien.jpg" alt="Chief Dr. Akpabio Ndarake Esien" loading="lazy"></figure>
-          <h3>Chief Dr. Akpabio Ndarake Esien</h3>
-          <p>PhD, AmbGw, JP<br>President, WAMASON</p>
+          <img src="speakers/esien.jpg" alt="Chief Dr. Akpabio Ndarake Esien" loading="lazy">
+          <div class="info"><h3>Chief Dr. Akpabio Ndarake Esien</h3><p>PhD, AmbGw, JP<br>President, WAMASON</p></div>
         </li>
       </ul>
     </div>
@@ -249,6 +275,8 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
     <span>The Circular Megacity. 10th December, 2026. Adeyemi Bero Auditorium, Alausa, Ikeja.</span>
   </div>
 </footer>
+
+<a class="btn btn-red float" id="floatReg" data-register href="#register">Register</a>
 
 <script>
 /* ============================================================
@@ -320,6 +348,18 @@ document.getElementById("mapLink").href =
       '<div class="slot"><h3>Ready to register?</h3><p>The registration form opens in a new tab.</p>' +
       '<a class="btn btn-red" href="' + url + '" target="_blank" rel="noopener">Open registration form</a></div>';
   }
+})();
+
+/* ---------- Floating Register button: shows after the hero, hides at the form ---------- */
+(function(){
+  const fab = document.getElementById("floatReg");
+  const hero = document.querySelector(".hero");
+  const reg = document.getElementById("register");
+  if (!("IntersectionObserver" in window)) return;
+  let heroOut = false, regIn = false;
+  const update = () => fab.classList.toggle("show", heroOut && !regIn);
+  new IntersectionObserver(e => { heroOut = !e[0].isIntersecting; update(); }).observe(hero);
+  new IntersectionObserver(e => { regIn = e[0].isIntersecting; update(); }, {threshold:.15}).observe(reg);
 })();
 
 /* ---------- Add to calendar (.ics) ---------- */
