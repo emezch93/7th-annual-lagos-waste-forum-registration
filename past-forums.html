@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Past Forums | Lagos Waste Forum</title>
+<meta name="description" content="Photographs from the first six editions of the Lagos Waste Forum, 1st to 6th.">
+<meta name="theme-color" content="#084D29">
+<meta property="og:title" content="Past Forums | Lagos Waste Forum">
+<meta property="og:description" content="Photographs from the first six editions of the Lagos Waste Forum.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#0A6B38;--forest-deep:#084D29;--red:#E3242B;--lime:#A5CD39;--lime-pale:#DCE9A0;
+  --ink:#10241A;--night:#0A1A11;--paper:#fff;
+  --display:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:1240px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:4.5rem}
+html.lock{overflow:hidden}
+body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.6;color:#fff;background:var(--night);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--wrap),100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--ink);padding:.6rem 1rem;z-index:80}
+.skip:focus{left:0}
+
+/* Top bar */
+.bar{position:sticky;top:0;z-index:40;background:rgba(8,77,41,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.12)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.bar img{height:42px;width:auto;background:#fff;border-radius:8px;padding:3px 8px}
+.bar nav{display:flex;align-items:center;gap:.4rem 1.4rem;font-weight:600;font-size:.95rem}
+.bar nav a{text-decoration:none;padding:.5rem .2rem;min-height:44px;display:inline-flex;align-items:center}
+.bar nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:600 .95rem/1 var(--body);padding:.85rem 1.3rem;border-radius:999px;background:var(--red);color:#fff;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{background:#C71B22;transform:translateY(-2px)}
+.bar nav .btn{padding:.7rem 1.2rem}
+.bar nav .btn:hover{text-decoration:none}
+.bar nav .hide-sm{display:none}
+@media(min-width:620px){.bar nav .hide-sm{display:inline-flex}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:var(--forest-deep);padding:clamp(3.5rem,9vw,7rem) 0 clamp(2.5rem,6vw,4rem)}
+.rings{position:absolute;right:-240px;top:-120px;width:760px;height:760px;pointer-events:none;opacity:.9}
+.hero .wrap{position:relative}
+.eyebrow{margin:0 0 1rem;font:600 1rem/1.2 var(--body);color:var(--lime)}
+h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(3.4rem,13vw,10rem);line-height:.86;letter-spacing:-.045em;text-wrap:balance}
+.hero-sub{margin:1.6rem 0 0;max-width:36ch;font:600 clamp(1.15rem,2.4vw,1.5rem)/1.4 var(--display);color:var(--lime-pale)}
+.ed-index{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;margin:clamp(2.2rem,5vw,3.5rem) 0 0;padding:0}
+.ed-index a{display:inline-flex;align-items:baseline;gap:.05em;min-width:4.2rem;justify-content:center;padding:.8rem 1.1rem;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;text-decoration:none;font:800 1.2rem/1 var(--display);transition:background .2s,color .2s,border-color .2s}
+.ed-index sup{font-size:.6em;font-weight:600}
+.ed-index a:hover{background:var(--lime);color:var(--forest-deep);border-color:var(--lime)}
+
+/* Archive */
+.archive{padding:clamp(2rem,5vw,4rem) 0 clamp(3rem,7vw,6rem)}
+.edition{display:grid;gap:1.4rem;padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid rgba(255,255,255,.14)}
+.edition:first-child{border-top:0}
+.edition-head h2{margin:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem 1rem;font-family:var(--display);font-weight:800}
+.ord{font-size:clamp(3.6rem,9vw,7.5rem);line-height:.85;letter-spacing:-.045em;color:var(--lime)}
+.ord sup{font-size:.38em;font-weight:600;letter-spacing:0;margin-left:.04em}
+.ed-name{font-size:1.05rem;font-weight:600;font-family:var(--body);color:var(--lime-pale)}
+.ed-count{margin:.5rem 0 0;font-size:.92rem;color:rgba(255,255,255,.7)}
+.shots{list-style:none;margin:0;padding:0;display:grid;gap:clamp(.7rem,1.5vw,1.1rem)}
+.shot{min-width:0}
+.ph{position:relative;display:block;width:100%;margin:0;padding:0;border:0;border-radius:6px;overflow:hidden;background:#143324;cursor:zoom-in;color:inherit}
+.ph img{width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .5s ease}
+.ph::after{content:"";position:absolute;inset:0;background:rgba(8,77,41,0);transition:background .3s}
+.ph:hover img{transform:scale(1.035)}
+.ph:hover::after{background:rgba(8,77,41,.12)}
+.js .ph img{opacity:0}
+.js .ph img.in{opacity:1}
+
+@media(min-width:860px){
+  .edition{grid-template-columns:minmax(170px,2.2fr) 9fr;gap:clamp(1.5rem,4vw,3.5rem)}
+  .edition-head{position:sticky;top:5.5rem;align-self:start}
+  .edition-head h2{display:block}
+  .ord{display:block}
+  .ed-name{display:block;margin-top:.7rem}
+  .shots{grid-template-columns:repeat(6,minmax(0,1fr));align-items:start}
+  .shot{grid-column:var(--col);grid-row:var(--row)}
+}
+
+/* Closing */
+.cta{background:var(--forest);padding:clamp(3rem,7vw,5rem) 0;text-align:center}
+.cta h2{margin:0 auto;max-width:18ch;font:800 clamp(2rem,5.5vw,3.6rem)/1.02 var(--display);letter-spacing:-.03em;text-wrap:balance}
+.cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;margin-top:1.8rem}
+.btn-light{background:#fff;color:var(--forest-deep)}
+.btn-light:hover{background:var(--lime-pale)}
+.btn-line{background:transparent;border:2px solid rgba(255,255,255,.6);color:#fff;padding:calc(.85rem - 2px) calc(1.3rem - 2px)}
+.btn-line:hover{background:#fff;color:var(--forest-deep)}
+footer{padding:1.6rem 0 2rem;font-size:.92rem;color:rgba(255,255,255,.7);background:var(--night)}
+
+/* Lightbox */
+.lb{border:0;padding:0;margin:0;width:100%;max-width:none;height:100%;max-height:none;background:rgba(4,12,8,.96);color:#fff;overflow:hidden}
+.lb[open]{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto minmax(0,1fr);animation:lbin .25s ease}
+.lb::backdrop{background:#040C08}
+@keyframes lbin{from{opacity:0}to{opacity:1}}
+.lb-top{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem clamp(.8rem,2vw,1.5rem)}
+.lb-cap{margin:0;font-weight:600;font-size:.95rem}
+.lb-cap span{color:var(--lime-pale);font-weight:500;margin-left:.6rem}
+.lb button.ctl{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);color:#fff;cursor:pointer;transition:background .2s,color .2s}
+.lb button.ctl:hover{background:#fff;color:var(--forest-deep)}
+.lb button.ctl svg{width:22px;height:22px}
+.lb-nav{align-self:center;margin:0 clamp(.4rem,2vw,1.4rem)}
+.lb-stage{margin:0;min-height:0;display:grid;place-items:center;padding:0 0 1rem}
+.lb-stage img{max-width:100%;max-height:calc(100dvh - 6.2rem);width:auto;height:auto;object-fit:contain;border-radius:4px;transition:opacity .25s ease}
+.lb-stage img.fade{opacity:0}
+@media(max-width:700px){
+  .lb[open]{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto}
+  .lb-nav{display:none}
+  .lb-stage{padding:0 .6rem}
+  .lb-mobile-nav{display:flex!important}
+}
+.lb-mobile-nav{display:none;justify-content:center;gap:1rem;padding:.8rem 0 1.1rem}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ph img,.lb-stage img,.btn{transition:none}
+  .ph:hover img{transform:none}
+  .lb[open]{animation:none}
+  .js .ph img{opacity:1}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#archive">Skip to the archive</a>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a href="index.html" aria-label="Lagos Waste Forum, home"><img src="assets/logo.png" alt="Lagos Waste Forum" width="860" height="510"></a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a class="hide-sm" href="index.html#speakers">The 7th Forum 2026</a>
+      <a class="btn" href="index.html#register">Register</a>
+    </nav>
+  </div>
+</header>
+
+<main id="archive">
+  <section class="hero" aria-labelledby="hero-h">
+    <svg class="rings" viewBox="0 0 400 400" fill="none" aria-hidden="true" focusable="false">
+      <circle cx="200" cy="200" r="196" stroke="#A5CD39" stroke-opacity=".28" stroke-width="1.5"/>
+      <circle cx="200" cy="200" r="150" stroke="#A5CD39" stroke-opacity=".26" stroke-width="1.5"/>
+      <circle cx="200" cy="200" r="104" stroke="#A5CD39" stroke-opacity=".24" stroke-width="1.5"/>
+      <circle cx="200" cy="200" r="58" stroke="#A5CD39" stroke-opacity=".22" stroke-width="1.5"/>
+    </svg>
+    <div class="wrap">
+      <p class="eyebrow">Lagos Waste Forum</p>
+      <h1 id="hero-h">Past<br>Forums</h1>
+      <p class="hero-sub">Photographs from the first six editions of the Lagos Waste Forum.</p>
+      <nav aria-label="Jump to an edition">
+        <ol class="ed-index"><li><a href="#lwf-1"><b>1</b><sup>st</sup></a></li><li><a href="#lwf-2"><b>2</b><sup>nd</sup></a></li><li><a href="#lwf-3"><b>3</b><sup>rd</sup></a></li><li><a href="#lwf-4"><b>4</b><sup>th</sup></a></li><li><a href="#lwf-5"><b>5</b><sup>th</sup></a></li><li><a href="#lwf-6"><b>6</b><sup>th</sup></a></li></ol>
+      </nav>
+    </div>
+  </section>
+
+  <div class="archive">
+    <div class="wrap">
+    <section class="edition" id="lwf-1" data-edition="1st Lagos Waste Forum" aria-labelledby="ed1-h">
+      <div class="edition-head">
+        <h2 id="ed1-h"><span class="ord">1<sup>st</sup></span><span class="ed-name">Lagos Waste Forum</span></h2>
+        <p class="ed-count">2 photographs</p>
+      </div>
+      <ul class="shots">
+          <li class="shot" style="--col:1/5;--row:1"><button class="ph" type="button" data-i="0" aria-label="View larger photo 1"><img src="1st-lwf/IMG-20261128-WA0106.jpg" alt="Speaker addressing the audience from a lectern at the 1st Lagos Waste Forum" width="960" height="567" loading="lazy" decoding="async"></button></li>
+          <li class="shot" style="--col:3/7;--row:2"><button class="ph" type="button" data-i="1" aria-label="View larger photo 2"><img src="1st-lwf/IMG-20261128-WA0107.jpg" alt="Attendees seated and listening during the 1st Lagos Waste Forum" width="960" height="571" loading="lazy" decoding="async"></button></li>
+      </ul>
+    </section>
+    <section class="edition" id="lwf-2" data-edition="2nd Lagos Waste Forum" aria-labelledby="ed2-h">
+      <div class="edition-head">
+        <h2 id="ed2-h"><span class="ord">2<sup>nd</sup></span><span class="ed-name">Lagos Waste Forum</span></h2>
+        <p class="ed-count">2 photographs</p>
+      </div>
+      <ul class="shots">
+          <li class="shot" style="--col:3/7;--row:1"><button class="ph" type="button" data-i="2" aria-label="View larger photo 3"><img src="2nd-lwf/IMG-20261128-WA0108.jpg" alt="Audience seated in the auditorium facing the stage at the 2nd Lagos Waste Forum" width="1080" height="678" loading="lazy" decoding="async"></button></li>
+          <li class="shot" style="--col:1/5;--row:2"><button class="ph" type="button" data-i="3" aria-label="View larger photo 4"><img src="2nd-lwf/IMG-20261128-WA0109.jpg" alt="Speaker addressing a full auditorium at the 2nd Lagos Waste Forum" width="1080" height="717" loading="lazy" decoding="async"></button></li>
+      </ul>
+    </section>
+    <section class="edition" id="lwf-3" data-edition="3rd Lagos Waste Forum" aria-labelledby="ed3-h">
+      <div class="edition-head">
+        <h2 id="ed3-h"><span class="ord">3<sup>rd</sup></span><span class="ed-name">Lagos Waste Forum</span></h2>
+        <p class="ed-count">3 photographs</p>
+      </div>
+      <ul class="shots">
+          <li class="shot" style="--col:1/5;--row:1"><button class="ph" type="button" data-i="4" aria-label="View larger photo 5"><img src="3rd-lwf/IMG-20261128-WA0113.jpg" alt="Speaker at a podium in front of a projected Lagos Waste Forum logo at the 3rd Lagos Waste Forum" width="883" height="718" loading="lazy" decoding="async"></button></li>
+          <li class="shot" style="--col:5/7;--row:1"><button class="ph" type="button" data-i="5" aria-label="View larger photo 6"><img src="3rd-lwf/IMG-20261128-WA0112.jpg" alt="Four people seated on stage in front of a Lagos Waste Forum screen at the 3rd Lagos Waste Forum" width="720" height="720" loading="lazy" decoding="async"></button></li>
+          <li class="shot" style="--col:2/5;--row:2"><button class="ph" type="button" data-i="6" aria-label="View larger photo 7"><img src="3rd-lwf/IMG-20261128-WA0114.jpg" alt="Speaker with a microphone beside a podium at the 3rd Lagos Waste Forum" width="718" height="718" loading="lazy" decoding="async"></button></li>
+      </ul>
+    </section>
+    <section class="edition" id="lwf-4" data-edition="4th Lagos Waste Forum" aria-labelledby="ed4-h">
+      <div class="edition-head">
+        <h2 id="ed4-h"><span class="ord">4<sup>th</sup></span><span class="ed-name">Lagos Waste Forum</span></h2>
+        <p class="ed-count">3 photographs</p>
+      </div>
+      <ul class="shots">
+          <li class="shot" style="--col:1/5;--row:1"><button class="ph" type="button" data-i="7" aria-label="View larger photo 8"><img src="4th-lwf/IMG-20261128-WA0116.jpg" alt="Three attendees posing in front of a partner backdrop at the 4th Lagos Waste Forum" width="1080" height="720" loading="lazy" decoding="async"></button></li>
+          <li class="shot" style="--col:5/7;--row:1"><button class="ph" type="button" data-i="8" aria-label="View larger photo 9"><img src="4th-lwf/IMG-20261128-WA0115.jpg" alt="Speaker at a podium in front of a Lagos Waste Forum banner at the 4th Lagos Waste Forum" width="596" height="514" loading="lazy" decoding="async"></button></li>
+          <li class="shot" style="--col:2/6;--row:2"><button class="ph" type="button" data-i="9" aria-label="View larger photo 10"><img src="4th-lwf/IMG-20261128-WA0117.jpg" alt="Speaker with a microphone at a podium in front of a Lagos Waste Forum banner at the 4th Lagos Waste Forum" width="1024" height="678" loading="lazy" decoding="async"></button></li>
+      </ul>
+    </section>
+    <section class="edition" id="lwf-5" data-edition="5th Lagos Waste Forum" aria-labelledby="ed5-h">
+      <div class="edition-head">
+        <h2 id="ed5-h"><span class="ord">5<sup>th</sup></span><span class="ed-name">Lagos Waste Forum</span></h2>
+        <p class="ed-count">2 photographs</p>
+      </div>
+      <ul class="shots">
+          <li class="shot" style="--col:1/5;--row:1"><button class="ph" type="button" data-i="10" aria-label="View larger photo 11"><img src="5th-lwf/IMG-20261128-WA0118.jpg" alt="Speaker standing before a Lagos Waste Forum backdrop with guests seated at tables at the 5th Lagos Waste Forum" width="2048" height="1451" loading="lazy" decoding="async"></button></li>
+          <li class="shot" style="--col:4/7;--row:2"><button class="ph" type="button" data-i="11" aria-label="View larger photo 12"><img src="5th-lwf/FB_IMG_1795856683382.jpg" alt="Three men seated on stage during a panel at the 5th Lagos Waste Forum" width="720" height="708" loading="lazy" decoding="async"></button></li>
+      </ul>
+    </section>
+    <section class="edition" id="lwf-6" data-edition="6th Lagos Waste Forum" aria-labelledby="ed6-h">
+      <div class="edition-head">
+        <h2 id="ed6-h"><span class="ord">6<sup>th</sup></span><span class="ed-name">Lagos Waste Forum</span></h2>
+        <p class="ed-count">4 photographs</p>
+      </div>
+      <ul class="shots">
+          <li class="shot" style="--col:1/5;--row:1"><button class="ph" type="button" data-i="12" aria-label="View larger photo 13"><img src="6th-lwf/IMG-20261128-WA0120.jpg" alt="Speaker with a microphone at the 6th Lagos Waste Forum" width="1280" height="889" loading="lazy" decoding="async"></button></li>
+          <li class="shot" style="--col:5/7;--row:1"><button class="ph" type="button" data-i="13" aria-label="View larger photo 14"><img src="6th-lwf/IMG-20261128-WA0121.jpg" alt="Speaker in a red jacket at a lectern at the 6th Lagos Waste Forum" width="1401" height="2048" loading="lazy" decoding="async"></button></li>
+          <li class="shot" style="--col:1/4;--row:2"><button class="ph" type="button" data-i="14" aria-label="View larger photo 15"><img src="6th-lwf/IMG-20261128-WA0122.jpg" alt="Speaker gesturing while talking into a microphone at the 6th Lagos Waste Forum" width="1280" height="917" loading="lazy" decoding="async"></button></li>
+          <li class="shot" style="--col:4/7;--row:2"><button class="ph" type="button" data-i="15" aria-label="View larger photo 16"><img src="6th-lwf/IMG-20261128-WA0123.jpg" alt="Speaker in a striped top talking into a microphone at the 6th Lagos Waste Forum" width="1280" height="893" loading="lazy" decoding="async"></button></li>
+      </ul>
+    </section>
+    </div>
+  </div>
+
+  <section class="cta" aria-labelledby="cta-h">
+    <div class="wrap">
+      <h2 id="cta-h">Join us at the 7th Lagos Waste Forum 2026</h2>
+      <div class="cta-row">
+        <a class="btn btn-light" href="index.html#register">Register now</a>
+        <a class="btn btn-line" href="index.html">Back to the homepage</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Lagos Waste Forum. Photographs from editions 1 to 6.</div>
+</footer>
+
+<dialog class="lb" id="lightbox" aria-label="Photo viewer">
+  <div class="lb-top">
+    <p class="lb-cap" id="lbCap" aria-live="polite"></p>
+    <button class="ctl" type="button" id="lbClose" aria-label="Close photo viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <button class="ctl lb-nav" type="button" id="lbPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <figure class="lb-stage" id="lbStage"><img id="lbImg" alt="" decoding="async"></figure>
+  <button class="ctl lb-nav" type="button" id="lbNext" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="lb-mobile-nav">
+    <button class="ctl" type="button" id="lbPrevM" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="ctl" type="button" id="lbNextM" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</dialog>
+
+<script>
+document.documentElement.classList.add("js");
+
+/* Fade each photo in once it has loaded */
+document.querySelectorAll(".ph img").forEach(img => {
+  const show = () => img.classList.add("in");
+  if (img.complete) show(); else { img.addEventListener("load", show); img.addEventListener("error", show); }
+});
+
+/* Lightbox */
+(function(){
+  const dlg = document.getElementById("lightbox");
+  const big = document.getElementById("lbImg");
+  const cap = document.getElementById("lbCap");
+  const btns = Array.from(document.querySelectorAll(".ph"));
+  const items = btns.map(b => {
+    const img = b.querySelector("img");
+    const sec = b.closest(".edition");
+    const inEd = Array.from(sec.querySelectorAll(".ph"));
+    return { src: img.getAttribute("src"), alt: img.alt, ed: sec.dataset.edition, n: inEd.indexOf(b) + 1, of: inEd.length };
+  });
+  let cur = 0, startX = null;
+
+  function show(i){
+    cur = (i + items.length) % items.length;
+    const it = items[cur];
+    big.classList.add("fade");
+    const swap = () => {
+      big.src = it.src; big.alt = it.alt;
+      cap.innerHTML = "";
+      cap.append(it.ed + " ");
+      const s = document.createElement("span"); s.textContent = "Photo " + it.n + " of " + it.of; cap.append(s);
+      requestAnimationFrame(() => big.classList.remove("fade"));
+    };
+    setTimeout(swap, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 120);
+    [cur + 1, cur - 1].forEach(j => { const n = items[(j + items.length) % items.length]; new Image().src = n.src; });
+  }
+  function open(i){ big.classList.remove("fade"); show(i); dlg.showModal(); document.documentElement.classList.add("lock"); }
+
+  btns.forEach((b, i) => b.addEventListener("click", () => open(i)));
+  const go = d => show(cur + d);
+  ["lbPrev","lbPrevM"].forEach(id => document.getElementById(id).addEventListener("click", () => go(-1)));
+  ["lbNext","lbNextM"].forEach(id => document.getElementById(id).addEventListener("click", () => go(1)));
+  document.getElementById("lbClose").addEventListener("click", () => dlg.close());
+  document.getElementById("lbStage").addEventListener("click", e => { if (e.target !== big) dlg.close(); });
+  dlg.addEventListener("close", () => document.documentElement.classList.remove("lock"));
+  dlg.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+    else if (e.key === "Home") { e.preventDefault(); show(0); }
+    else if (e.key === "End") { e.preventDefault(); show(items.length - 1); }
+  });
+  dlg.addEventListener("touchstart", e => { startX = e.touches[0].clientX; }, {passive:true});
+  dlg.addEventListener("touchend", e => {
+    if (startX === null) return;
+    const dx = e.changedTouches[0].clientX - startX; startX = null;
+    if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>

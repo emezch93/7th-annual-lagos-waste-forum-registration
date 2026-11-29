@@ -170,17 +170,67 @@ h2{margin:0 0 .6rem;font-family:var(--display);font-weight:800;font-size:clamp(2
 .slogan-sub{margin:1rem 0 0;font:700 clamp(1rem,2.4vw,1.3rem)/1.3 var(--display);color:var(--lime);letter-spacing:.02em}
 .slogan-note{margin:1.2rem auto 0;max-width:46ch;color:var(--lime-pale)}
 
-/* Contact / partnership callout */
+/* Contact / partnership */
 .contact-section{padding-top:0}
-.contact-panel{margin-top:clamp(2rem,5vw,3.2rem);display:grid;gap:1.6rem;background:var(--mist);border-radius:28px;padding:clamp(1.4rem,4vw,2.6rem);border:1px solid #dfe8cf}
-.contact-panel h3{margin:0 0 .4rem;font:800 clamp(1.4rem,3vw,2rem)/1.1 var(--display);color:var(--forest)}
-.contact-panel .contact-lead{margin:0 0 .9rem;color:var(--muted);font-size:.95rem}
-.contact-panel .contact-name{margin:0;font-weight:700;color:var(--ink)}
-.contact-panel .contact-role{margin:.15rem 0 .9rem;color:var(--forest)}
-.contact-panel address{font-style:normal;color:var(--muted);font-size:.95rem;line-height:1.55}
-.contact-panel .contact-links{display:flex;flex-wrap:wrap;gap:.7rem 1.2rem;margin-top:1rem}
-.contact-panel .contact-links a{color:var(--forest);font-weight:600;text-decoration-thickness:1px;text-underline-offset:3px}
-@media(min-width:700px){.contact-panel{grid-template-columns:1fr 1fr;align-items:center}.contact-panel .contact-details{border-left:1px solid #d2dfc0;padding-left:1.6rem}}
+.contact-section .lead{margin-bottom:clamp(1.4rem,4vw,2.2rem)}
+.contact-grid{display:grid;gap:1rem}
+.contact-card{display:flex;flex-direction:column;gap:.35rem;background:var(--mist);border:1px solid #dfe8cf;border-radius:24px;padding:clamp(1.4rem,3.5vw,2rem)}
+.contact-tag{align-self:flex-start;margin:0 0 .5rem;padding:.3rem .8rem;border-radius:999px;background:var(--forest);color:#fff;font:600 .82rem/1.2 var(--body)}
+.contact-card h3{margin:0;font:800 clamp(1.25rem,2.6vw,1.6rem)/1.15 var(--display);color:var(--forest);letter-spacing:-.01em}
+.contact-person{margin:.2rem 0 0;font-weight:600;color:var(--ink)}
+.contact-person span{font-weight:400;color:var(--muted)}
+.contact-card address{font-style:normal;color:var(--muted);font-size:.95rem;line-height:1.55;margin-top:.5rem}
+.contact-phone{margin-top:auto;padding-top:1rem}
+.contact-phone small{display:block;font:500 .82rem/1 var(--body);color:var(--muted);margin-bottom:.3rem}
+.contact-phone a{display:inline-flex;align-items:center;min-height:44px;font:800 clamp(1.2rem,2.6vw,1.45rem)/1 var(--display);color:var(--forest);text-decoration-thickness:2px;text-underline-offset:4px}
+.contact-other{margin-top:1rem;border:1px solid #dfe8cf;border-radius:24px;padding:clamp(1.3rem,3.5vw,1.8rem) clamp(1.4rem,3.5vw,2rem)}
+.contact-other h3{margin:0 0 .8rem;font:800 1.15rem/1.2 var(--display);color:var(--forest)}
+.contact-other ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem 2rem}
+.contact-other li{display:flex;flex-wrap:wrap;gap:.2rem .8rem;align-items:baseline}
+.contact-other li span{min-width:3.2rem;font-size:.85rem;color:var(--muted)}
+.contact-other a{color:var(--forest);font-weight:600;overflow-wrap:anywhere;text-decoration-thickness:1px;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+@media(min-width:700px){.contact-grid{grid-template-columns:1fr 1fr}.contact-other ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Board members */
+.board-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
+.member{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--mist);border:1px solid #dfe8cf}
+.member img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.member:hover img{transform:scale(1.04)}
+@media(min-width:700px){.board-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}}
+@media(prefers-reduced-motion:reduce){.member img{transition:none}.member:hover img{transform:none}}
+
+/* Past forums teaser */
+.past-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem 2rem;margin-bottom:clamp(1.4rem,4vw,2.2rem)}
+.past-head .lead{margin-bottom:0}
+.past-strip{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.past-strip a{position:relative;display:block;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:var(--forest-deep);text-decoration:none}
+.past-strip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.past-strip a:hover img{transform:scale(1.06)}
+.past-strip span{position:absolute;left:.7rem;bottom:.7rem;padding:.3rem .75rem;border-radius:999px;background:rgba(8,77,41,.92);color:#fff;font:800 .95rem/1.2 var(--display)}
+@media(min-width:700px){.past-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.past-strip{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.past-strip img{transition:none}.past-strip a:hover img{transform:none}}
+
+/* Donation */
+.donate{padding-top:0}
+.donate-card{display:grid;gap:1.6rem;background:var(--mist);border:1px solid #dfe8cf;border-radius:28px;padding:clamp(1.5rem,4vw,2.6rem)}
+.donate-card h2{margin-bottom:.5rem;font-size:clamp(1.8rem,4vw,2.6rem)}
+.donate-card p{margin:0;color:var(--muted);max-width:40ch}
+.bank{margin:0;display:grid;gap:1rem}
+.bank div{display:grid;gap:.15rem}
+.bank dt{font:600 .85rem/1.2 var(--body);color:var(--muted)}
+.bank dd{margin:0;font:700 1.1rem/1.3 var(--display);color:var(--ink)}
+.bank .acct{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1rem}
+.bank .acct-no{font:800 clamp(1.9rem,6vw,2.6rem)/1 var(--display);letter-spacing:.04em;color:var(--forest);font-variant-numeric:tabular-nums;-webkit-user-select:all;user-select:all}
+.copy-btn{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.65rem 1.1rem;border-radius:999px;border:2px solid var(--forest);background:#fff;color:var(--forest);font:600 .95rem/1 var(--body);cursor:pointer;transition:background .15s,color .15s}
+.copy-btn:hover,.copy-btn.done{background:var(--forest);color:#fff}
+.copy-btn svg{width:1rem;height:1rem}
+.copy-note{min-height:1.4em;margin-top:.4rem;font-size:.9rem;color:var(--forest);font-weight:600}
+@media(min-width:800px){.donate-card{grid-template-columns:1fr 1.3fr;align-items:center;gap:2.5rem}}
+
+/* Footer links */
+.foot-nav{display:flex;flex-wrap:wrap;gap:.2rem 1.3rem}
+.foot-nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--forest);font-weight:600;text-decoration-thickness:1px;text-underline-offset:3px}
 
 /* Footer */
 footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;color:var(--muted)}
@@ -315,7 +365,7 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
     </div>
   </section>
 
-  <section class="section" aria-labelledby="sp-h">
+  <section class="section" id="speakers" aria-labelledby="sp-h">
     <div class="wrap">
       <h2 id="sp-h">Speakers</h2>
       <p class="lead">Confirmed keynote speakers at the 7th Lagos Waste Forum 2026.</p>
@@ -409,31 +459,104 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
       </div>
     </div>
   </section>
-  <section class="section contact-section" aria-labelledby="contact-h">
+  <section class="section" id="board" aria-labelledby="board-h">
     <div class="wrap">
-      <div class="contact-panel">
+      <h2 id="board-h">Board members</h2>
+      <p class="lead">The board of the Lagos Waste Forum.</p>
+      <ul class="board-grid">
+        <li class="member"><img src="board-members/IMG-20261128-WA0047.jpg" alt="Board member, photograph 1 of 6" width="1511" height="2048" loading="lazy" decoding="async" style="object-position:50% 18%"></li>
+        <li class="member"><img src="board-members/IMG-20261128-WA0048.jpg" alt="Board member, photograph 2 of 6" width="1483" height="2048" loading="lazy" decoding="async" style="object-position:50% 20%"></li>
+        <li class="member"><img src="board-members/IMG-20261128-WA0049.jpg" alt="Board member, photograph 3 of 6" width="1335" height="2048" loading="lazy" decoding="async" style="object-position:50% 24%"></li>
+        <li class="member"><img src="board-members/IMG-20261128-WA0050.jpg" alt="Board member, photograph 4 of 6" width="1411" height="2048" loading="lazy" decoding="async" style="object-position:50% 28%"></li>
+        <li class="member"><img src="board-members/IMG-20261128-WA0051.jpg" alt="Board member, photograph 5 of 6" width="467" height="656" loading="lazy" decoding="async" style="object-position:50% 28%"></li>
+        <li class="member"><img src="board-members/IMG-20261128-WA0052.jpg" alt="Board member, photograph 6 of 6" width="189" height="189" loading="lazy" decoding="async" style="object-position:50% 40%"></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="past-forums" aria-labelledby="past-h">
+    <div class="wrap">
+      <div class="past-head">
         <div>
-          <h3 id="contact-h">Participation, Partnership &amp; Sponsorship</h3>
-          <p class="contact-lead">Connect with the Lagos Waste Forum Secretariat for participation, partnership and sponsorship enquiries.</p>
-          <p class="contact-name">Oluwatosin Adekunle</p>
-          <p class="contact-role">Secretariat Officer</p>
+          <h2 id="past-h">Past forums</h2>
+          <p class="lead">Photographs from the first six editions of the Lagos Waste Forum.</p>
         </div>
-        <div class="contact-details">
+        <a class="btn btn-ghost" href="past-forums.html">Explore the archive</a>
+      </div>
+      <ul class="past-strip">
+        <li><a href="past-forums.html#lwf-1" aria-label="1st Lagos Waste Forum photographs"><img src="1st-lwf/IMG-20261128-WA0107.jpg" alt="Attendees seated and listening during the 1st Lagos Waste Forum" loading="lazy" decoding="async"><span>1st</span></a></li>
+        <li><a href="past-forums.html#lwf-2" aria-label="2nd Lagos Waste Forum photographs"><img src="2nd-lwf/IMG-20261128-WA0109.jpg" alt="Speaker addressing a full auditorium at the 2nd Lagos Waste Forum" loading="lazy" decoding="async"><span>2nd</span></a></li>
+        <li><a href="past-forums.html#lwf-3" aria-label="3rd Lagos Waste Forum photographs"><img src="3rd-lwf/IMG-20261128-WA0112.jpg" alt="Four people seated on stage in front of a Lagos Waste Forum screen at the 3rd Lagos Waste Forum" loading="lazy" decoding="async"><span>3rd</span></a></li>
+        <li><a href="past-forums.html#lwf-4" aria-label="4th Lagos Waste Forum photographs"><img src="4th-lwf/IMG-20261128-WA0116.jpg" alt="Three attendees posing in front of a partner backdrop at the 4th Lagos Waste Forum" loading="lazy" decoding="async"><span>4th</span></a></li>
+        <li><a href="past-forums.html#lwf-5" aria-label="5th Lagos Waste Forum photographs"><img src="5th-lwf/IMG-20261128-WA0118.jpg" alt="Speaker standing before a Lagos Waste Forum backdrop at the 5th Lagos Waste Forum" loading="lazy" decoding="async"><span>5th</span></a></li>
+        <li><a href="past-forums.html#lwf-6" aria-label="6th Lagos Waste Forum photographs"><img src="6th-lwf/IMG-20261128-WA0122.jpg" alt="Speaker gesturing while talking into a microphone at the 6th Lagos Waste Forum" loading="lazy" decoding="async"><span>6th</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Participation, Partnership &amp; Sponsorship</h2>
+      <p class="lead">Connect with the Lagos Waste Forum Secretariat for participation, partnership and sponsorship enquiries.</p>
+
+      <div class="contact-grid">
+        <article class="contact-card" aria-labelledby="conv-h">
+          <p class="contact-tag">Founder/Convener</p>
+          <h3 id="conv-h">Amb. Obuesi Phillips</h3>
+          <div class="contact-phone"><small>Phone</small><a href="tel:+2348163193136">+2348163193136</a></div>
+        </article>
+
+        <article class="contact-card" aria-labelledby="sec-h">
+          <p class="contact-tag">Secretariat</p>
+          <h3 id="sec-h">Lagos Waste Forum Secretariat &amp; Coordination Office</h3>
+          <p class="contact-person">Oluwatosin Adekunle, <span>Secretariat Officer</span></p>
           <address>
-            <strong>Lagos Waste Forum Secretariat &amp; Coordination Office</strong><br>
             30 Onibu Ore Street,<br>
             Off Afolabi Dada Street,<br>
             Ikate, Surulere, Lagos State, Nigeria.
           </address>
-          <div class="contact-links">
-            <a href="tel:+2347050933127">Tel: +234 705 093 3127</a>
-            <a href="mailto:coordinator@lagoswasteforum.org">coordinator@lagoswasteforum.org</a>
-            <a href="mailto:lagoswasteforum@gmail.com">lagoswasteforum@gmail.com</a>
-          </div>
+          <div class="contact-phone"><small>Phone</small><a href="tel:+2347050933127">+234 705 093 3127</a></div>
+        </article>
+      </div>
+
+      <div class="contact-other">
+        <h3>Other Contact Information</h3>
+        <ul>
+          <li><span>Email</span><a href="mailto:coordinator@lagoswasteforum.org">coordinator@lagoswasteforum.org</a></li>
+          <li><span>Email</span><a href="mailto:lagoswasteforum@gmail.com">lagoswasteforum@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section donate" id="donate" aria-labelledby="donate-h">
+    <div class="wrap">
+      <div class="donate-card">
+        <div>
+          <h2 id="donate-h">Make a Donation</h2>
+          <p>Donations can be made by bank transfer to the account below.</p>
+        </div>
+        <div>
+          <dl class="bank">
+            <div><dt>Bank</dt><dd>Access Bank</dd></div>
+            <div>
+              <dt>Account Number</dt>
+              <dd class="acct">
+                <span class="acct-no" id="acctNo">1396804498</span>
+                <button class="copy-btn" type="button" id="copyAcct" aria-describedby="copyNote">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+                  <span id="copyLabel">Copy number</span>
+                </button>
+              </dd>
+            </div>
+            <div><dt>Account Name</dt><dd>Statewide Waste and Environmental Education Foundation</dd></div>
+          </dl>
+          <p class="copy-note" id="copyNote" role="status" aria-live="polite"></p>
         </div>
       </div>
     </div>
   </section>
+
   <section class="slogan" aria-label="Forum message">
     <div class="wrap">
       <p class="slogan-big">This Lagos is our responsibility!</p>
@@ -447,6 +570,13 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
   <div class="wrap foot">
     <img src="assets/logo.png" alt="Lagos Waste Forum" width="130" height="77">
     <span>The 7th Lagos Waste Forum 2026. The Circular Megacity. 10th December, 2026. Adeyemi Bero Auditorium, Alausa, Ikeja.</span>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="#register">Register</a>
+      <a href="past-forums.html">Past forums</a>
+      <a href="#board">Board members</a>
+      <a href="#contact">Contact</a>
+      <a href="#donate">Donate</a>
+    </nav>
   </div>
 </footer>
 
@@ -532,6 +662,45 @@ document.getElementById("mapLink").href =
       '<div class="slot"><h3>Ready to register?</h3><p>The registration form opens in a new tab.</p>' +
       '<a class="btn btn-red" href="' + url + '" target="_blank" rel="noopener">Open registration form</a></div>';
   }
+})();
+
+/* ---------- Donation: copy account number ---------- */
+(function(){
+  const btn = document.getElementById("copyAcct");
+  const label = document.getElementById("copyLabel");
+  const note = document.getElementById("copyNote");
+  const numEl = document.getElementById("acctNo");
+  let timer = null;
+
+  function selectNumber(){
+    const r = document.createRange(); r.selectNodeContents(numEl);
+    const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+  }
+  function fallbackCopy(text){
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;top:0;left:0;opacity:0";
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+    let ok = false; try { ok = document.execCommand("copy"); } catch(e){}
+    ta.remove(); return ok;
+  }
+  function feedback(ok){
+    clearTimeout(timer);
+    if (ok){
+      label.textContent = "Copied"; btn.classList.add("done");
+      note.textContent = "Account number copied.";
+    } else {
+      selectNumber();
+      note.textContent = "The number is selected. Press and hold, then choose Copy.";
+    }
+    timer = setTimeout(() => { label.textContent = "Copy number"; btn.classList.remove("done"); note.textContent = ""; }, 3000);
+  }
+  btn.addEventListener("click", async () => {
+    const text = numEl.textContent.trim();
+    try {
+      if (navigator.clipboard && window.isSecureContext){ await navigator.clipboard.writeText(text); feedback(true); return; }
+    } catch(e){}
+    feedback(fallbackCopy(text));
+  });
 })();
 
 /* ---------- Floating Register button: shows after the hero and until the form comes into view ---------- */
