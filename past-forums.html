@@ -67,8 +67,8 @@ h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(3.4rem,13
 .ord sup{font-size:.38em;font-weight:600;letter-spacing:0;margin-left:.04em}
 .ed-name{font-size:1.05rem;font-weight:600;font-family:var(--body);color:var(--lime-pale)}
 .ed-count{margin:.5rem 0 0;font-size:.92rem;color:rgba(255,255,255,.7)}
-.shots{list-style:none;margin:0;padding:0;display:grid;gap:clamp(.7rem,1.5vw,1.1rem)}
-.shot{min-width:0}
+.shots{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:clamp(.7rem,1.5vw,1.1rem)}
+.shot{min-width:0;break-inside:avoid;margin:0 0 clamp(.7rem,1.5vw,1.1rem)}
 .ph{position:relative;display:block;width:100%;margin:0;padding:0;border:0;border-radius:6px;overflow:hidden;background:#143324;cursor:zoom-in;color:inherit}
 .ph img{width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .5s ease}
 .ph::after{content:"";position:absolute;inset:0;background:rgba(8,77,41,0);transition:background .3s}
@@ -77,14 +77,17 @@ h1{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(3.4rem,13
 .js .ph img{opacity:0}
 .js .ph img.in{opacity:1}
 
+@media(min-width:620px){
+  .shots{display:block;columns:2;column-gap:clamp(.7rem,1.5vw,1.1rem)}
+  .shot{display:inline-block;width:100%}
+}
 @media(min-width:860px){
   .edition{grid-template-columns:minmax(170px,2.2fr) 9fr;gap:clamp(1.5rem,4vw,3.5rem)}
   .edition-head{position:sticky;top:5.5rem;align-self:start}
   .edition-head h2{display:block}
   .ord{display:block}
   .ed-name{display:block;margin-top:.7rem}
-  .shots{grid-template-columns:repeat(6,minmax(0,1fr));align-items:start}
-  .shot{grid-column:var(--col);grid-row:var(--row)}
+  .shots{columns:2}
 }
 
 /* Closing */
@@ -167,8 +170,8 @@ footer{padding:1.6rem 0 2rem;font-size:.92rem;color:rgba(255,255,255,.7);backgro
         <p class="ed-count">2 photographs</p>
       </div>
       <ul class="shots">
-          <li class="shot" style="--col:1/5;--row:1"><button class="ph" type="button" data-i="0" aria-label="View larger photo 1"><img src="1st-lwf/IMG-20261128-WA0106.jpg" alt="Speaker addressing the audience from a lectern at the 1st Lagos Waste Forum" width="960" height="567" loading="lazy" decoding="async"></button></li>
-          <li class="shot" style="--col:3/7;--row:2"><button class="ph" type="button" data-i="1" aria-label="View larger photo 2"><img src="1st-lwf/IMG-20261128-WA0107.jpg" alt="Attendees seated and listening during the 1st Lagos Waste Forum" width="960" height="571" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="0" aria-label="View larger photo 1"><img src="1st-lwf/IMG-20261128-WA0106.jpg" alt="Speaker addressing the audience from a lectern at the 1st Lagos Waste Forum" width="960" height="567" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="1" aria-label="View larger photo 2"><img src="1st-lwf/IMG-20261128-WA0107.jpg" alt="Attendees seated and listening during the 1st Lagos Waste Forum" width="960" height="571" loading="lazy" decoding="async"></button></li>
       </ul>
     </section>
     <section class="edition" id="lwf-2" data-edition="2nd Lagos Waste Forum" aria-labelledby="ed2-h">
@@ -177,8 +180,8 @@ footer{padding:1.6rem 0 2rem;font-size:.92rem;color:rgba(255,255,255,.7);backgro
         <p class="ed-count">2 photographs</p>
       </div>
       <ul class="shots">
-          <li class="shot" style="--col:3/7;--row:1"><button class="ph" type="button" data-i="2" aria-label="View larger photo 3"><img src="2nd-lwf/IMG-20261128-WA0108.jpg" alt="Audience seated in the auditorium facing the stage at the 2nd Lagos Waste Forum" width="1080" height="678" loading="lazy" decoding="async"></button></li>
-          <li class="shot" style="--col:1/5;--row:2"><button class="ph" type="button" data-i="3" aria-label="View larger photo 4"><img src="2nd-lwf/IMG-20261128-WA0109.jpg" alt="Speaker addressing a full auditorium at the 2nd Lagos Waste Forum" width="1080" height="717" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="2" aria-label="View larger photo 3"><img src="2nd-lwf/IMG-20261128-WA0108.jpg" alt="Audience seated in the auditorium facing the stage at the 2nd Lagos Waste Forum" width="1080" height="678" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="3" aria-label="View larger photo 4"><img src="2nd-lwf/IMG-20261128-WA0109.jpg" alt="Speaker addressing a full auditorium at the 2nd Lagos Waste Forum" width="1080" height="717" loading="lazy" decoding="async"></button></li>
       </ul>
     </section>
     <section class="edition" id="lwf-3" data-edition="3rd Lagos Waste Forum" aria-labelledby="ed3-h">
@@ -187,9 +190,9 @@ footer{padding:1.6rem 0 2rem;font-size:.92rem;color:rgba(255,255,255,.7);backgro
         <p class="ed-count">3 photographs</p>
       </div>
       <ul class="shots">
-          <li class="shot" style="--col:1/5;--row:1"><button class="ph" type="button" data-i="4" aria-label="View larger photo 5"><img src="3rd-lwf/IMG-20261128-WA0113.jpg" alt="Speaker at a podium in front of a projected Lagos Waste Forum logo at the 3rd Lagos Waste Forum" width="883" height="718" loading="lazy" decoding="async"></button></li>
-          <li class="shot" style="--col:5/7;--row:1"><button class="ph" type="button" data-i="5" aria-label="View larger photo 6"><img src="3rd-lwf/IMG-20261128-WA0112.jpg" alt="Four people seated on stage in front of a Lagos Waste Forum screen at the 3rd Lagos Waste Forum" width="720" height="720" loading="lazy" decoding="async"></button></li>
-          <li class="shot" style="--col:2/5;--row:2"><button class="ph" type="button" data-i="6" aria-label="View larger photo 7"><img src="3rd-lwf/IMG-20261128-WA0114.jpg" alt="Speaker with a microphone beside a podium at the 3rd Lagos Waste Forum" width="718" height="718" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="4" aria-label="View larger photo 5"><img src="3rd-lwf/IMG-20261128-WA0113.jpg" alt="Speaker at a podium in front of a projected Lagos Waste Forum logo at the 3rd Lagos Waste Forum" width="883" height="718" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="5" aria-label="View larger photo 6"><img src="3rd-lwf/IMG-20261128-WA0112.jpg" alt="Four people seated on stage in front of a Lagos Waste Forum screen at the 3rd Lagos Waste Forum" width="720" height="720" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="6" aria-label="View larger photo 7"><img src="3rd-lwf/IMG-20261128-WA0114.jpg" alt="Speaker with a microphone beside a podium at the 3rd Lagos Waste Forum" width="718" height="718" loading="lazy" decoding="async"></button></li>
       </ul>
     </section>
     <section class="edition" id="lwf-4" data-edition="4th Lagos Waste Forum" aria-labelledby="ed4-h">
@@ -198,9 +201,9 @@ footer{padding:1.6rem 0 2rem;font-size:.92rem;color:rgba(255,255,255,.7);backgro
         <p class="ed-count">3 photographs</p>
       </div>
       <ul class="shots">
-          <li class="shot" style="--col:1/5;--row:1"><button class="ph" type="button" data-i="7" aria-label="View larger photo 8"><img src="4th-lwf/IMG-20261128-WA0116.jpg" alt="Three attendees posing in front of a partner backdrop at the 4th Lagos Waste Forum" width="1080" height="720" loading="lazy" decoding="async"></button></li>
-          <li class="shot" style="--col:5/7;--row:1"><button class="ph" type="button" data-i="8" aria-label="View larger photo 9"><img src="4th-lwf/IMG-20261128-WA0115.jpg" alt="Speaker at a podium in front of a Lagos Waste Forum banner at the 4th Lagos Waste Forum" width="596" height="514" loading="lazy" decoding="async"></button></li>
-          <li class="shot" style="--col:2/6;--row:2"><button class="ph" type="button" data-i="9" aria-label="View larger photo 10"><img src="4th-lwf/IMG-20261128-WA0117.jpg" alt="Speaker with a microphone at a podium in front of a Lagos Waste Forum banner at the 4th Lagos Waste Forum" width="1024" height="678" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="7" aria-label="View larger photo 8"><img src="4th-lwf/IMG-20261128-WA0116.jpg" alt="Three attendees posing in front of a partner backdrop at the 4th Lagos Waste Forum" width="1080" height="720" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="8" aria-label="View larger photo 9"><img src="4th-lwf/IMG-20261128-WA0115.jpg" alt="Speaker at a podium in front of a Lagos Waste Forum banner at the 4th Lagos Waste Forum" width="596" height="514" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="9" aria-label="View larger photo 10"><img src="4th-lwf/IMG-20261128-WA0117.jpg" alt="Speaker with a microphone at a podium in front of a Lagos Waste Forum banner at the 4th Lagos Waste Forum" width="1024" height="678" loading="lazy" decoding="async"></button></li>
       </ul>
     </section>
     <section class="edition" id="lwf-5" data-edition="5th Lagos Waste Forum" aria-labelledby="ed5-h">
@@ -209,8 +212,8 @@ footer{padding:1.6rem 0 2rem;font-size:.92rem;color:rgba(255,255,255,.7);backgro
         <p class="ed-count">2 photographs</p>
       </div>
       <ul class="shots">
-          <li class="shot" style="--col:1/5;--row:1"><button class="ph" type="button" data-i="10" aria-label="View larger photo 11"><img src="5th-lwf/IMG-20261128-WA0118.jpg" alt="Speaker standing before a Lagos Waste Forum backdrop with guests seated at tables at the 5th Lagos Waste Forum" width="2048" height="1451" loading="lazy" decoding="async"></button></li>
-          <li class="shot" style="--col:4/7;--row:2"><button class="ph" type="button" data-i="11" aria-label="View larger photo 12"><img src="5th-lwf/FB_IMG_1795856683382.jpg" alt="Three men seated on stage during a panel at the 5th Lagos Waste Forum" width="720" height="708" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="10" aria-label="View larger photo 11"><img src="5th-lwf/IMG-20261128-WA0118.jpg" alt="Speaker standing before a Lagos Waste Forum backdrop with guests seated at tables at the 5th Lagos Waste Forum" width="2048" height="1451" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="11" aria-label="View larger photo 12"><img src="5th-lwf/FB_IMG_1795856683382.jpg" alt="Three men seated on stage during a panel at the 5th Lagos Waste Forum" width="720" height="708" loading="lazy" decoding="async"></button></li>
       </ul>
     </section>
     <section class="edition" id="lwf-6" data-edition="6th Lagos Waste Forum" aria-labelledby="ed6-h">
@@ -219,10 +222,10 @@ footer{padding:1.6rem 0 2rem;font-size:.92rem;color:rgba(255,255,255,.7);backgro
         <p class="ed-count">4 photographs</p>
       </div>
       <ul class="shots">
-          <li class="shot" style="--col:1/5;--row:1"><button class="ph" type="button" data-i="12" aria-label="View larger photo 13"><img src="6th-lwf/IMG-20261128-WA0120.jpg" alt="Speaker with a microphone at the 6th Lagos Waste Forum" width="1280" height="889" loading="lazy" decoding="async"></button></li>
-          <li class="shot" style="--col:5/7;--row:1"><button class="ph" type="button" data-i="13" aria-label="View larger photo 14"><img src="6th-lwf/IMG-20261128-WA0121.jpg" alt="Speaker in a red jacket at a lectern at the 6th Lagos Waste Forum" width="1401" height="2048" loading="lazy" decoding="async"></button></li>
-          <li class="shot" style="--col:1/4;--row:2"><button class="ph" type="button" data-i="14" aria-label="View larger photo 15"><img src="6th-lwf/IMG-20261128-WA0122.jpg" alt="Speaker gesturing while talking into a microphone at the 6th Lagos Waste Forum" width="1280" height="917" loading="lazy" decoding="async"></button></li>
-          <li class="shot" style="--col:4/7;--row:2"><button class="ph" type="button" data-i="15" aria-label="View larger photo 16"><img src="6th-lwf/IMG-20261128-WA0123.jpg" alt="Speaker in a striped top talking into a microphone at the 6th Lagos Waste Forum" width="1280" height="893" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="12" aria-label="View larger photo 13"><img src="6th-lwf/IMG-20261128-WA0120.jpg" alt="Speaker with a microphone at the 6th Lagos Waste Forum" width="1280" height="889" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="13" aria-label="View larger photo 14"><img src="6th-lwf/IMG-20261128-WA0121.jpg" alt="Speaker in a red jacket at a lectern at the 6th Lagos Waste Forum" width="1401" height="2048" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="14" aria-label="View larger photo 15"><img src="6th-lwf/IMG-20261128-WA0122.jpg" alt="Speaker gesturing while talking into a microphone at the 6th Lagos Waste Forum" width="1280" height="917" loading="lazy" decoding="async"></button></li>
+          <li class="shot"><button class="ph" type="button" data-i="15" aria-label="View larger photo 16"><img src="6th-lwf/IMG-20261128-WA0123.jpg" alt="Speaker in a striped top talking into a microphone at the 6th Lagos Waste Forum" width="1280" height="893" loading="lazy" decoding="async"></button></li>
       </ul>
     </section>
     </div>
