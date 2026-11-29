@@ -9,11 +9,11 @@
 <meta property="og:title" content="The 7th Lagos Waste Forum 2026">
 <meta property="og:description" content="The Circular Megacity: Reimagining Lagos Through Waste Diplomacy, Green Investment and Urban Transformation. 10th December 2026.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://emezch93.github.io/7th-annual-lagos-waste-forum-registration/">
-<meta property="og:image" content="https://emezch93.github.io/7th-annual-lagos-waste-forum-registration/assets/logo.png">
+<meta property="og:url" content="https://emezch93.github.io/lagos-waste-forum-2026/">
+<meta property="og:image" content="https://emezch93.github.io/lagos-waste-forum-2026/assets/logo.png">
 <meta property="og:image:alt" content="Lagos Waste Forum logo">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://emezch93.github.io/7th-annual-lagos-waste-forum-registration/">
+<link rel="canonical" href="https://emezch93.github.io/lagos-waste-forum-2026/">
 <link rel="icon" href="assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -192,12 +192,15 @@ h2{margin:0 0 .6rem;font-family:var(--display);font-weight:800;font-size:clamp(2
 @media(min-width:700px){.contact-grid{grid-template-columns:1fr 1fr}.contact-other ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Board members */
-.board-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
-.member{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--mist);border:1px solid #dfe8cf}
-.member img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.member:hover img{transform:scale(1.04)}
-@media(min-width:700px){.board-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}}
-@media(prefers-reduced-motion:reduce){.member img{transition:none}.member:hover img{transform:none}}
+.board-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem .9rem}
+.member{display:flex;flex-direction:column;gap:.85rem;min-width:0}
+.member-photo{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--mist);border:1px solid #dfe8cf}
+.member-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.member:hover .member-photo img{transform:scale(1.04)}
+.member-name{margin:0;font:800 clamp(1rem,2.2vw,1.2rem)/1.2 var(--display);color:var(--forest-deep);letter-spacing:-.01em}
+.member-role{margin:.2rem 0 0;font-size:.92rem;line-height:1.35;color:var(--muted)}
+@media(min-width:700px){.board-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.2rem}}
+@media(prefers-reduced-motion:reduce){.member-photo img{transition:none}.member:hover .member-photo img{transform:none}}
 
 /* Past forums teaser */
 .past-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem 2rem;margin-bottom:clamp(1.4rem,4vw,2.2rem)}
@@ -464,12 +467,30 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
       <h2 id="board-h">Board members</h2>
       <p class="lead">The board of the Lagos Waste Forum.</p>
       <ul class="board-grid">
-        <li class="member"><img src="board-members/IMG-20261128-WA0047.jpg" alt="Board member, photograph 1 of 6" width="1511" height="2048" loading="lazy" decoding="async" style="object-position:50% 18%"></li>
-        <li class="member"><img src="board-members/IMG-20261128-WA0048.jpg" alt="Board member, photograph 2 of 6" width="1483" height="2048" loading="lazy" decoding="async" style="object-position:50% 20%"></li>
-        <li class="member"><img src="board-members/IMG-20261128-WA0049.jpg" alt="Board member, photograph 3 of 6" width="1335" height="2048" loading="lazy" decoding="async" style="object-position:50% 24%"></li>
-        <li class="member"><img src="board-members/IMG-20261128-WA0050.jpg" alt="Board member, photograph 4 of 6" width="1411" height="2048" loading="lazy" decoding="async" style="object-position:50% 28%"></li>
-        <li class="member"><img src="board-members/IMG-20261128-WA0051.jpg" alt="Board member, photograph 5 of 6" width="467" height="656" loading="lazy" decoding="async" style="object-position:50% 28%"></li>
-        <li class="member"><img src="board-members/IMG-20261128-WA0052.jpg" alt="Board member, photograph 6 of 6" width="189" height="189" loading="lazy" decoding="async" style="object-position:50% 40%"></li>
+        <li class="member">
+          <div class="member-photo"><img src="board-members/IMG-20261128-WA0052.jpg" alt="Dr. Mfon Archibong, Board Member" width="189" height="189" loading="lazy" decoding="async" style="object-position:50% 40%"></div>
+          <div><p class="member-name">Dr. Mfon Archibong</p><p class="member-role">Board Member</p></div>
+        </li>
+        <li class="member">
+          <div class="member-photo"><img src="board-members/IMG-20261128-WA0051.jpg" alt="Theodore Teddy Ogbonna, Board Member" width="467" height="656" loading="lazy" decoding="async" style="object-position:50% 28%"></div>
+          <div><p class="member-name">Theodore Teddy Ogbonna</p><p class="member-role">Board Member</p></div>
+        </li>
+        <li class="member">
+          <div class="member-photo"><img src="board-members/IMG-20261128-WA0050.jpg" alt="Mr. Ola Oresanya, Board Member" width="1411" height="2048" loading="lazy" decoding="async" style="object-position:50% 28%"></div>
+          <div><p class="member-name">Mr. Ola Oresanya</p><p class="member-role">Board Member</p></div>
+        </li>
+        <li class="member">
+          <div class="member-photo"><img src="board-members/IMG-20261128-WA0049.jpg" alt="Mrs. Nwamaka Onyemelukwe, Board Member" width="1335" height="2048" loading="lazy" decoding="async" style="object-position:50% 24%"></div>
+          <div><p class="member-name">Mrs. Nwamaka Onyemelukwe</p><p class="member-role">Board Member</p></div>
+        </li>
+        <li class="member">
+          <div class="member-photo"><img src="board-members/IMG-20261128-WA0048.jpg" alt="Amb. Obuesi Phillips, Founder and Convener" width="1483" height="2048" loading="lazy" decoding="async" style="object-position:50% 20%"></div>
+          <div><p class="member-name">Amb. Obuesi Phillips</p><p class="member-role">Founder &amp; Convener</p></div>
+        </li>
+        <li class="member">
+          <div class="member-photo"><img src="board-members/IMG-20261128-WA0047.jpg" alt="Mrs. Belinda Aderonke Odeneye, Board Chairperson" width="1511" height="2048" loading="lazy" decoding="async" style="object-position:50% 18%"></div>
+          <div><p class="member-name">Mrs. Belinda Aderonke Odeneye</p><p class="member-role">Board Chairperson</p></div>
+        </li>
       </ul>
     </div>
   </section>
