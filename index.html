@@ -132,8 +132,10 @@ h2{margin:0 0 .6rem;font-family:var(--display);font-weight:800;font-size:clamp(2
 .partner-marquee{position:relative;display:block;width:100%;max-width:100%;overflow:hidden;margin-top:clamp(1.4rem,4vw,2.2rem);padding:1.2rem 0;isolation:isolate;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%)}
 .partner-track{display:flex;flex-flow:row nowrap;align-items:center;width:max-content;will-change:transform;animation:partner-float 40s linear infinite}
 .partner-track>ul{display:flex;flex:0 0 auto;flex-flow:row nowrap;align-items:center;gap:clamp(1.25rem,3.5vw,2.75rem);width:max-content;list-style:none;margin:0;padding:0 clamp(1.25rem,3.5vw,2.75rem) 0 0}
-.partner-track li{display:grid;flex:0 0 auto;place-items:center;width:clamp(124px,17vw,210px);height:clamp(100px,12vw,124px);padding:.8rem}
+.partner-track li{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);flex:0 0 auto;place-items:center;overflow:hidden;width:clamp(124px,17vw,210px);height:clamp(100px,12vw,124px);padding:.8rem}
 .partner-track img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+/* Square logo files that carry a thin outer frame and wide white margins: trim the frame and enlarge the mark */
+.partner-track img.sq{width:auto;height:100%;aspect-ratio:1/1;clip-path:inset(1.5%);transform:scale(1.22)}
 @keyframes partner-float{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 /* When the script is running it drives the movement itself (exact loop length, pause control) */
 .partner-marquee.is-js .partner-track{animation:none}
@@ -442,9 +444,10 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
             <li><img src="partners/cocacola.png" alt="The Coca-Cola Company" decoding="async"></li>
             <li><img src="partners/sweep.png" alt="SWEEP" decoding="async"></li>
             <li><img src="partners/IMG-20261128-WA0035.jpg" alt="Lagos State Ministry of the Environment" decoding="async"></li>
-            <li><img src="partners/IMG-20261128-WA0036.jpg" alt="Funded by the European Union" decoding="async"></li>
             <li><img src="partners/IMG-20261128-WA0038.jpg" alt="WAMASON, Waste Management Society of Nigeria" decoding="async"></li>
             <li><img src="partners/IMG-20261128-WA0040.jpg" alt="Zoomlion Nigeria Limited" decoding="async"></li>
+            <li><img class="sq" src="partners/IMG-20261130-WA0008.jpg" alt="Orange Petrochemical" decoding="async"></li>
+            <li><img class="sq" src="partners/IMG-20261130-WA0009.jpg" alt="United Petrochemical" decoding="async"></li>
           </ul>
           <ul aria-hidden="true">
             <li><img src="partners/netzero.png" alt="" decoding="async"></li>
@@ -454,9 +457,10 @@ footer{padding:2.2rem 0 2.6rem;border-top:1px solid #dfe8cf;font-size:.95rem;col
             <li><img src="partners/cocacola.png" alt="" decoding="async"></li>
             <li><img src="partners/sweep.png" alt="" decoding="async"></li>
             <li><img src="partners/IMG-20261128-WA0035.jpg" alt="" decoding="async"></li>
-            <li><img src="partners/IMG-20261128-WA0036.jpg" alt="" decoding="async"></li>
             <li><img src="partners/IMG-20261128-WA0038.jpg" alt="" decoding="async"></li>
             <li><img src="partners/IMG-20261128-WA0040.jpg" alt="" decoding="async"></li>
+            <li><img class="sq" src="partners/IMG-20261130-WA0008.jpg" alt="" decoding="async"></li>
+            <li><img class="sq" src="partners/IMG-20261130-WA0009.jpg" alt="" decoding="async"></li>
           </ul>
         </div>
       </div>
